@@ -1,0 +1,21 @@
+name: Publish staged H2AC download
+on:
+  push:
+    branches: ['incoming/**']
+    paths: ['incoming/**']
+
+concurrency:
+  group: h2ac-download-${{ startsWith(github.ref_name, 'incoming/app/') }}-${{ contains(github.ref_name, '/test/') }}
+  cancel-in-progress: false
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Publish Release assets and update channel
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 .github/scripts/publish.py
