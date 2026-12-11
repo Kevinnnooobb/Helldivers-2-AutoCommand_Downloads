@@ -1,0 +1,58 @@
+{
+  "manifest_version": 2,
+  "min_app_version": "2.0.0",
+  "modules": {
+    "armor-helmets": {
+      "asset": "module-armor-helmets.zip",
+      "content_sha256": "8d6eec09f184fb75d86ef1428a9273722ff5388612360835f88753a9bb56a20e",
+      "file_count": 1,
+      "sha256": "117572a70c5d930b130864bc857e59ff9487446f9f3fc7bd47283ab3268e6769",
+      "size": 2496
+    },
+    "catalog": {
+      "asset": "module-catalog.zip",
+      "content_sha256": "b2ee0aa7d3af5a0e26a610d84705c7e12de354780baf76fb5ddcebb1d4ed984a",
+      "file_count": 1,
+      "sha256": "a134a3261cc2dcf3f4489e04f22eee2a9eeeec1225bd6e45adc911aef3ee1d79",
+      "size": 18993
+    },
+    "equipment-assets": {
+      "asset": "module-equipment-assets.zip",
+      "content_sha256": "d33609f183a68d4f364a9b72feabf146b2a2e76915a839ccd29c3f339ee3c7d7",
+      "file_count": 108,
+      "sha256": "fc772e842c094e3253f321b7bfcbb968d2ed53d42e3fba8cfb0ee7f3fb7ed7df",
+      "size": 1880733
+    },
+    "icons-additions": {
+      "asset": "module-icons-additions.zip",
+      "content_sha256": "4843843b7e56b96efc1cedb03e83e92c92a799977150f75f117c74d58cba0d60",
+      "file_count": 10,
+      "sha256": "8ad41e9c7f06e0143219146c35ae537f7e378f9d056c708bf87b365ce4af5726",
+      "size": 88011
+    },
+    "icons-display": {
+      "asset": "module-icons-display.zip",
+      "content_sha256": "9b1c17749984227c4d849b2021c3029452e130109a23d285891f76dd6d0ba6fb",
+      "file_count": 141,
+      "sha256": "4aa64a484a86c0d4b05b6e189fc9cd125bcc9fb8e5d217265df536be46511662",
+      "size": 663094
+    },
+    "icons-recognition": {
+      "asset": "module-icons-recognition.zip",
+      "content_sha256": "72c23ec0a0c6ac62efba79034df3ab72635c1cbd3131e6bdfe73776768447042",
+      "file_count": 110,
+      "sha256": "d0ed6359b1950f8c820aacd6e2a58bdcecf7751839f2e0a9931f52ba2e30a704",
+      "size": 417514
+    },
+    "weapons": {
+      "asset": "module-weapons.zip",
+      "content_sha256": "1eb8950fc7a18a7332cf4c48a9ec6b9664fc2242ba2842ca9079014c040bc50d",
+      "file_count": 1,
+      "sha256": "814c5714c9d2e97a651fe2cecaf9cafd0264194ae2f3d4eb8e89e0a7bc8381a3",
+      "size": 4754
+    }
+  },
+  "notes": "",
+  "revision": 1,
+  "schema_version": 1
+}
