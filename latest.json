@@ -1,0 +1,10 @@
+{
+  "version": "2.0.0",
+  "notes": "H2AC test-v2.0.0",
+  "platforms": {
+    "windows-x86_64": {
+      "url": "https://github.com/Kevinnnooobb/Helldivers-2-AutoCommand_Downloads/releases/download/test-v2.0.0/H2AC_2.0.0_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTS251MElJbmhYN1Y5bDdjNlNsZzhIQStza2JwVnRPcERCRE1JZk94QTlrd0dzNERFakJ6OTU4cHAyTFFWN1pFR0t6OUpCT0hxS0cxaHhWVzdET2N4YkhjaWZJTmIyWHdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTE2MTg4CWZpbGU6SDJBQ18yLjAuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246Mi4wLjAKVkRySlhvUFY5VGtNbld5enZpdEcvcXE3MmJxVjJ2OGNCYmxUTWo5YVBWNUlsTFcvMHp0NXlXQy83VVZOY2JpTWxFemNDZ0J2MkZFZVFpU3h0SkN3QUE9PQo="
+    }
+  }
+}
