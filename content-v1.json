@@ -1,0 +1,1319 @@
+{
+  "files": {
+    "data.json": {
+      "asset": "data.json",
+      "sha256": "f55a9019e5cedf6130a7d7aa1f5d9df1f9cfa6b7d964283638d6df803cd8f1fb",
+      "size": 156309
+    },
+    "icons/additions/apex.png": {
+      "asset": "a812d36fcbd84f5213cac84d7a1292e272482f1292e00497a16ead6d8b630324.png",
+      "sha256": "3fab611541babba2bb00bfda5b51673cbca37148b66a3de3ab1b6b7f4b5baaf7",
+      "size": 3305
+    },
+    "icons/additions/frv-support-gunner.png": {
+      "asset": "afbd61c6804b4e9ba38f6ff20f849c6edb6fff53ca736c790805e3a5fe0e6eeb.png",
+      "sha256": "54fd193875775b42dc08212638601a3d463c6ced3783bbed35b1649007c6a6d6",
+      "size": 12333
+    },
+    "icons/additions/frv-support-incinerator.png": {
+      "asset": "d258dc4deb51ebfac92679394743b6f64087280d4986dc564804336670bcb171.png",
+      "sha256": "faca4bb5b0b3023d0a2595641c72764709d7c42e018556e36bce4ef23f0ec6fc",
+      "size": 13903
+    },
+    "icons/additions/frv-support-supply.png": {
+      "asset": "d9286dcf9e8f2fecd02ef8a17a3b02ad8979e8e92c24af415ab845de5fe65014.png",
+      "sha256": "254444abaf0054303bb09c95fe0a8c16b6bb7e4d8fb74c6a680b682dce2a48c7",
+      "size": 11189
+    },
+    "icons/additions/integrated-extinguishers.png": {
+      "asset": "cbed0378e62b1bb1400033f66c7355d509bcb5c51b294d4139ac11a31e59e9d0.png",
+      "sha256": "61ac739c9c26b875c1bb64d550ee6f7ec5ccc3ecc61d779261c1b5ed7a6cc2f9",
+      "size": 14504
+    },
+    "icons/additions/maelstrom.png": {
+      "asset": "52099f5c46ff6a8baac962180a4550cf01dcf50e7984c8fcfaedc2f63590eff5.png",
+      "sha256": "e3ce02a8db0d7b433b7d5f1c9fdfada8e277e7aa3709fe99d546012122461e12",
+      "size": 2750
+    },
+    "icons/additions/nova.png": {
+      "asset": "27edfda75367cbed2e7399de242b8ab41894ec1a263561599d09535c9d5720d5.png",
+      "sha256": "908abe935316f929719a7594769dfd1e0c251e26dd0f9767b055bc5baaeebad3",
+      "size": 2851
+    },
+    "icons/additions/shield-piercer.png": {
+      "asset": "77c7b78d347215704e47de446fb5b631393ce83d9d8fd247202b315f802422ee.png",
+      "sha256": "91bedc735fd39a21afb61c88a470aa9c6ac6ff8dadb306d80e3e2ae9723bfab7",
+      "size": 3396
+    },
+    "icons/additions/stone-burner.png": {
+      "asset": "3702069dc8449bca6d990a29430647540ba815ffb2a4c0862e3f2ccddc97c172.png",
+      "sha256": "0f07ef1b66591fd07ff60b86fa1ad32d1b1b60952bf1cfa85432f96e52c62d66",
+      "size": 5741
+    },
+    "icons/additions/surplus-eat-allocation.png": {
+      "asset": "358c1560ed721278b2ef1af0f6fc3459b6c5ba48d1a1af7e784d4358777ccf64.png",
+      "sha256": "0ba13d0417a5bb803154d38590fb8fd2c294628a9f6c3a59664b161be6122f10",
+      "size": 18134
+    },
+    "icons/display/40_k_meltagun.png": {
+      "asset": "69329b68b6355388fb06c3c4d279ba30ece37b067153d1b76a528b8945667109.png",
+      "sha256": "aaf0ba5f0c0cc1de2351fb5394d3dd06eeb986c3ded8490fd13ee59b60b31f6e",
+      "size": 4790
+    },
+    "icons/display/airburst_rocket_launcher.png": {
+      "asset": "23eceb29f1bf2ac38cce66a2a0244c0b30c09a2a7e3fedfe2be4f83f71378b48.png",
+      "sha256": "0f87c26cc5718b08d4daa451d3ff10fc683881c35f49c3bc516a41454b83d0de",
+      "size": 9722
+    },
+    "icons/display/anti_materiel_rifle.png": {
+      "asset": "d201999f52d3b290e2f671a990ab7288f3746fb0e2e95d9d3a920b91868dd469.png",
+      "sha256": "5bbb07c08ce26d03006d501d4d0f6bd2bd744046cf49cd3b7bfe0083ad402343",
+      "size": 7295
+    },
+    "icons/display/anti_personnel_minefield.png": {
+      "asset": "260a15a5495ad12c4a9168d79e27ebf9c4a879c0b89b47ec77f4f1bbcd071c15.png",
+      "sha256": "f0155ddf978e05a3b00a21ce6c4ba4ac975c19cb9b9eaed0eb5a27f6d3c10cb1",
+      "size": 5263
+    },
+    "icons/display/anti_tank_emplacement.png": {
+      "asset": "0dcabe368d172891d7e37f51685919d53018efc44fc77aa9930134437c64cf46.png",
+      "sha256": "256e3ffb86c071d094e0fd87fb19017a733a4300f865d45bf5e22cff1bb5611e",
+      "size": 9322
+    },
+    "icons/display/anti_tank_mines.png": {
+      "asset": "af02fa766dcaf7025fd845a073ed14afab05f1e6a0b375ed7aa99adaa93b02b2.png",
+      "sha256": "744f24c414a8aa28008a9e64e3a9cbfcb00f2eb4cc1ee2ca4191ad896081a878",
+      "size": 7894
+    },
+    "icons/display/apex.png": {
+      "asset": "0e04cb2a0153d8de4496af432026321f6480c2069ba20c14c3061d29394c97d3.png",
+      "sha256": "5a5b8dbc63facda8ed45cea44ef45f8c85ac16d680f4c8479bd7464ae4dc4c3a",
+      "size": 3299
+    },
+    "icons/display/arc_thrower.png": {
+      "asset": "efbb480e32e0a4656659c601288867bbd87c1b2ff71c171de96dd59d440818b5.png",
+      "sha256": "ba61881df6f578b517e9bedb3fcfb5bbe8aca4b07a544db3e4b46081baf01495",
+      "size": 8185
+    },
+    "icons/display/armed_resupply_pods.png": {
+      "asset": "3ece51b253ed2ec1090c4850a665097bcc952d99711254e0b0cbebd8de604564.png",
+      "sha256": "ccabb6bbcadd46c7d31a5f78f7199b4b5a710a73529aef5e8b5a08154447fcda",
+      "size": 5321
+    },
+    "icons/display/autocannon.png": {
+      "asset": "fab6a428183ca004759bc87a01effefe2a3350806c50829d8858a2371340d692.png",
+      "sha256": "621beefecd2bac50104d9e36dff7a89888f5ce0831f936af1366788bbc0c72dd",
+      "size": 5503
+    },
+    "icons/display/autocannon_sentry.png": {
+      "asset": "f2b2a31a8467c576f0d174e29d320c8144fb965b821c7ed4418cd16940df3a9d.png",
+      "sha256": "fb7ff9ce282a2b1aeb4245cac036db972f7ecf730a6e32b50509322c717c3e09",
+      "size": 8735
+    },
+    "icons/display/ballistic_shield_backpack.png": {
+      "asset": "9167431f7cf0490e11c89e5d5e53ef786d47125d94dc00b7464a8453e85253e9.png",
+      "sha256": "d71516f05971aedba5e8dab929622c9818dfc569055f9bac0e04e9523363c0d4",
+      "size": 10747
+    },
+    "icons/display/bastion_mk_xvi.png": {
+      "asset": "a9254301fffeca225495cf45aebe601fc691c2a1377415d8d698706be62f7fb7.png",
+      "sha256": "96ff66cfff3b5ae38d7452d0764bdc4042d0f822a76569a51b14b9d869d5e4af",
+      "size": 5357
+    },
+    "icons/display/belt_fed_grenade_launcher.png": {
+      "asset": "f56932c0dd7912bea60317309ca2e6d46d56e0aa32db91ea162fac78bd0763eb.png",
+      "sha256": "c991b103a134f8875354f028da0c2ae2c0e796ca9b54d6f7bf8dc2d9d3417d43",
+      "size": 2073
+    },
+    "icons/display/breakthrough_exosuit.png": {
+      "asset": "5b32a01fbfa235ecbf40f084bc3991d0409a3d58da44361388611cd648f8e274.png",
+      "sha256": "348db608f3abfc03b5723a06fcff1fc27d8f1a90d90ee0edd9736c2f4b4f7da3",
+      "size": 9454
+    },
+    "icons/display/bullet_storm.png": {
+      "asset": "e9bed04bb2a898eabc1ceac73f131e696f6c3e6c358f334515a5807c6b7b6262.png",
+      "sha256": "ce82a3d92f791f53787afaebf7cadd7390d3baa06110982d688308a78c6924a7",
+      "size": 6272
+    },
+    "icons/display/c4_pack.png": {
+      "asset": "6d4923a27aa9bb8bb541c4d3e5f6c4d75949ce0056a5a67ae1491b675ab28707.png",
+      "sha256": "89ad37f9501f16f46a8fdce73f8c9e5a8952bdb684a28dc712818cc7c4f70f45",
+      "size": 10433
+    },
+    "icons/display/call_in_super_destroyer.png": {
+      "asset": "f472d4cea79961bff2183ad415b208348d68e5d833519459dc079cd181a2d563.png",
+      "sha256": "e3e0841e4dcc06534ab2399c4e8785c0069dbfa5ecfeca74368cf72780ac44d8",
+      "size": 8962
+    },
+    "icons/display/cargo_container.png": {
+      "asset": "0e0bdcbbfd4c7c96f4b638da0dd0bc0a397c98950a19fc59ee2e3c2229e15ab7.png",
+      "sha256": "dbb9c97f594d9805b7a0671d6d99e191e18ea21cd8904535f876ee6d875f6511",
+      "size": 6975
+    },
+    "icons/display/commando.png": {
+      "asset": "e328f9c1c7fa5e818ce77802cbd1557a99d6257b6e760e4339aca30db0c2b0d6.png",
+      "sha256": "6eef918946e383d57b33d4c0657a6d049e519cd68d8aa105826cc8440357b7af",
+      "size": 5853
+    },
+    "icons/display/concealed_insertion.png": {
+      "asset": "b2d8401de3bd18fd400841f5d9a513553bb038d693da1387f9580309d5c4c6fa.png",
+      "sha256": "1b6b979bf45e94b50afa0bdf80ae307b516092facba1dd42c0a0af3dbd76e400",
+      "size": 5668
+    },
+    "icons/display/cqc_20.png": {
+      "asset": "b84a449758ad1bed672686d39b0882ee8c1a883bb09c72ddc9a327f4287de6e9.png",
+      "sha256": "65574c53744437bddbd934fce31ac574356275191c2393a8c8e8afaf7513b5e2",
+      "size": 7932
+    },
+    "icons/display/cremator.png": {
+      "asset": "e16b3577cdf6d02a50de55ec4c7999052bccca4c9ed63fbc512240c974d9dfcb.png",
+      "sha256": "a72d8fffafc7425602c3a8d490cfae7860487cbaa33ef12e41cf2a71749c27e9",
+      "size": 6946
+    },
+    "icons/display/dark_fluid_vessel.png": {
+      "asset": "a5833067de711ed74f740360247472a84a358ab9496c78b279485e60da3b5fb0.png",
+      "sha256": "7414ef38723f9e73868ded10d5f9dbb1fafbaa6672040127644f6ee971d48e47",
+      "size": 11794
+    },
+    "icons/display/dead_sprint.png": {
+      "asset": "f78c204458239aa37a6cee4e02186930d04bcf738d86cb6b189395d5d3ac7f02.png",
+      "sha256": "f567a952dcbb04b5d89f5778df39e4664dcc978ce36be5ad9d702c6b8cf84cb6",
+      "size": 4724
+    },
+    "icons/display/defoliation_tool.png": {
+      "asset": "cf067d1dcf6118ff02a1f27e2d37eece83010c3bfe7a1109d1e4381acb3399e1.png",
+      "sha256": "e17047b0bc08c84dd8523b32cc97960e03f6531728b3df1be8f59c7a2f5e4134",
+      "size": 9394
+    },
+    "icons/display/directional_shield.png": {
+      "asset": "a1a96e92797a84b952152be40c400e645fab7fa515b03937a7f956cc63fd5743.png",
+      "sha256": "bc6fb08d8eda431d22cbe7371db9058497358c54585d1eb07d7d48f57408a9e2",
+      "size": 10243
+    },
+    "icons/display/drill.png": {
+      "asset": "f646dfaeac9df6cc94ffa34dc06fa2c6ebc60fdd956c639aaf82a9d8aae553a0.png",
+      "sha256": "59f7f51fbf7bcb1273a3f936420a65cb148210e47552afda4a98a798c91490ae",
+      "size": 4077
+    },
+    "icons/display/eagle_110mm_rocket_pods.png": {
+      "asset": "e5c3d7c236c95f6aa4b9d5a17aa6972657a8c02cf1ea1943d7f50302f78e1286.png",
+      "sha256": "8b8ed5bbf2445097f36e8df3b2a5f483b157861515300386b031d6b7da2ba448",
+      "size": 12097
+    },
+    "icons/display/eagle_500kg_bomb.png": {
+      "asset": "cecb2f41fb36157a160eec2241056815c03337aad429c72d02ebc1837a59d605.png",
+      "sha256": "1fe85f9bef95966bda38819e207cadbecf1607c108528285b6f300f1e70ff7f7",
+      "size": 9878
+    },
+    "icons/display/eagle_airstrike.png": {
+      "asset": "ec7e7ceb1893e5b507e69a71d3ff3937b1cb0241603af4f0ef4183272bb309df.png",
+      "sha256": "137d8526659811edecb57cf4bbc0b04aea14e9b00edab2b0589e983431a4e290",
+      "size": 10963
+    },
+    "icons/display/eagle_cluster_bomb.png": {
+      "asset": "508e99d29c45d60752aa472968038327eb98ce678adcebc7f43ddcdab8cda584.png",
+      "sha256": "541a00938f93df4fd26216ff7310abfc42dfc5e3a8e749ed9a3e077d987787e1",
+      "size": 11756
+    },
+    "icons/display/eagle_gas_airstrike.png": {
+      "asset": "2f63314ac51b29180520e4b558447945e2cf22f69be01758952673c696c032fa.png",
+      "sha256": "aa7015e1623f62fc42faa3d38525325e33e3c6cc15eb6b71a1e0ee84f072ebd6",
+      "size": 6104
+    },
+    "icons/display/eagle_napalm_airstrike.png": {
+      "asset": "b2dc04644282a4d11529a52301f4a2076b4bce5ff3416d7ba29cb1e5df22343c.png",
+      "sha256": "e0d4a9ce371d45a767649f0db125096542932051107d9c0e8d3ba9a959b1f090",
+      "size": 10952
+    },
+    "icons/display/eagle_rearm.png": {
+      "asset": "790d94d40cb70d26d52c93087242972de025eb735a8644d791470a2fc58018f3.png",
+      "sha256": "d78d869e186cb8f6a105ca1d1772099ee19947aea89c8b682247ef30032f4fbe",
+      "size": 12384
+    },
+    "icons/display/eagle_smoke_strike.png": {
+      "asset": "b51227fec621ce6630e65eb217ae5a56c915b3e7ed9182318c205a813359264f.png",
+      "sha256": "b658fcc4a015a7bdc891cd60ba4a46c0c324f7b080655940c576551dc6559fe2",
+      "size": 9091
+    },
+    "icons/display/eagle_strafing_run.png": {
+      "asset": "61cfd8a46db67e8dbb01c895fa785dcc79a6f8c4a96cf66f7c0b2c94d4d0de47.png",
+      "sha256": "efc956782c531109827256be070acbb869045809c1fdc4170800cc07be348ece",
+      "size": 13819
+    },
+    "icons/display/eagle_stratagem_fallback.png": {
+      "asset": "99f5246ed801b8bba941a8f40241a49abd60d77effb48f7d3dc7ae44c3bc5281.png",
+      "sha256": "b363f2f1829d07371367f5da1c149c4b9b5f2abdf633a5de37de3793cba15e20",
+      "size": 3873
+    },
+    "icons/display/eat_411.png": {
+      "asset": "9bc963bb0f8db47612ce6866a877bb0a684e0968a5f59913b60e494859ccb060.png",
+      "sha256": "b581e83f6cff89391d5594cc087d1f77e97ccd02653a72a6b96f18e4d0a7f70f",
+      "size": 6175
+    },
+    "icons/display/emancipator_exosuit.png": {
+      "asset": "61c568d7dca56391e8444548e4a714d419fda5fad4f0d539f4f8229429fc9a0c.png",
+      "sha256": "e9945f32e2fe63fc3d873b650e8f59c2f907bc8e8de38af23aa41f669ea26017",
+      "size": 10351
+    },
+    "icons/display/ems_mortar_sentry.png": {
+      "asset": "1599d14b2122f6c4f8bf1626c054442481682f3be4353c5dc6a6aaa1eef7d6ac.png",
+      "sha256": "5e6dc84742200baac2c90364f2cd91bc29d5bb7e0f2cc01300d047ac782aaee8",
+      "size": 9474
+    },
+    "icons/display/epoch.png": {
+      "asset": "88bc51674c05576eddff5fe1422bfd009c489cc8b20bb46e3cf7128f3dec1479.png",
+      "sha256": "510590ab68735731a8e1bb403a60b0648d156ee74d71c916692b1ab45e97360b",
+      "size": 9055
+    },
+    "icons/display/expendable_anti_tank.png": {
+      "asset": "6a1405488620d77b7860a6d40d8b530a0c3136de1b4b608c67fc77fc8e648a2c.png",
+      "sha256": "1e5f8bc6a8418e352f567297db71308a8811c6b0a32430138d4a8190bb79c78e",
+      "size": 5343
+    },
+    "icons/display/expendable_napalm.png": {
+      "asset": "721e3520810bd863710948e8d80bb5154f98192f3373b2df2af123bbba7839f5.png",
+      "sha256": "09d8843942a96c847c8d42d3477d2d716b1fd4868cb0a364378c35be7f41c8e3",
+      "size": 7495
+    },
+    "icons/display/experimental_infusion.png": {
+      "asset": "933da2b39a32f14fee55ce77a1229bf236fd11c2e584bb87f0acb19a16bbe4d7.png",
+      "sha256": "7c762f7992294d972efeac85e9419ccf2d088f76cb22ab5d6da62bb56783dcb5",
+      "size": 4648
+    },
+    "icons/display/expert_extraction_pilot.png": {
+      "asset": "4052a28daa75877583954f010022eb77222bb8f224fef4f9054a79bb50512652.png",
+      "sha256": "75378e8f000418062ea7cb52480d2e56de003470782e1f7b80803efeb00f181f",
+      "size": 5307
+    },
+    "icons/display/fast_recon_vehicle.png": {
+      "asset": "22bb2c3e8356b772f42a2bf761e4a4acb1afd11d1f960998683d046007297bac.png",
+      "sha256": "50401734bb882e53b68bdc84a115d5c892f7bc5c025c0a5e98a0ddbdf0dc6d90",
+      "size": 5281
+    },
+    "icons/display/firebomb_hellpods.png": {
+      "asset": "bcf249bcaa3f7b8adb479f34c314bdca0b6924be7d04e4018aa0689bbb73fc35.png",
+      "sha256": "04392f8b2a73f43b34f6b4b6838bca6c9b199657262da366ac175855be9801f8",
+      "size": 3904
+    },
+    "icons/display/flame_sentry.png": {
+      "asset": "35656a806161672d78ffdf73fd18006515cc6899bd43c550fc775d46b99c4025.png",
+      "sha256": "322c87abb79edd286db38b4fb36794efb088a16ef411df74cb9add215d5c8309",
+      "size": 9203
+    },
+    "icons/display/flamethrower.png": {
+      "asset": "3e5b59cb873f5a15a6ad17ef541ae25e71ddbdbe2f2d79262fa7b2456942b67a.png",
+      "sha256": "d8a371c0db750b373616a2d4daf3f51d347bce4b094846636a5f195084851a44",
+      "size": 6939
+    },
+    "icons/display/flexible_reinforcement_budget.png": {
+      "asset": "e8b59c112ae381098a2e70001f414ae3be1fc68538898131d017f27ad77b87f9.png",
+      "sha256": "a7cd9fdfa35b34550f8e18ce15ab4b154dd83dcadc3c1f38548c6ff8d1ff1aeb",
+      "size": 4189
+    },
+    "icons/display/gas_mine.png": {
+      "asset": "c64474201d3af74bbb22a305ca9f1690cac6e88a1fbc9a23320a15ab2fdadfcd.png",
+      "sha256": "a4a936c442f70b4d191474aa6e2dbf06d7c0c0b066b2657b04a2acd48b748d17",
+      "size": 8000
+    },
+    "icons/display/gas_mines.png": {
+      "asset": "7e382c0252e6c8c90b955c6b479cda8b3e8eac5a69c88e239451bbbab4a99bf9.png",
+      "sha256": "bbfca81b0f25a799214dbf0748c059fff2c5bb78b5103b18db1b4e17b1a789d6",
+      "size": 4319
+    },
+    "icons/display/gas_mortar_sentry.png": {
+      "asset": "da83a03c658a7423aa36cff4948a07a5aed9de2fdfed0a620b0ee79debb501cd.png",
+      "sha256": "62591691bc494866dfb1e93da70dbab1efb1b4d75497a44933605144cb4d7241",
+      "size": 10711
+    },
+    "icons/display/gatling_sentry.png": {
+      "asset": "08845400c0ea5e6b118445f0efe616a904fe098184738f6b79c1f53c9af3096c.png",
+      "sha256": "cec580dcc2d4d7ec1af48b9dfa022170402ab2adab439af9b5691869ca200ff2",
+      "size": 7463
+    },
+    "icons/display/gl_28.png": {
+      "asset": "e713e95003c9db28d3aa791dbd19ab76b01aa564d18e6f8b261f9486e534eee7.png",
+      "sha256": "09fbe16c72235c48ddeb582d0923a8b693a4c4329740b8d5c4292f0395dce582",
+      "size": 5753
+    },
+    "icons/display/gl_52_de_escalator.png": {
+      "asset": "d44fe272569cadc2a21d3d29a3d129c4eed0d265cd27bd36bdb65365ffeafaf0.png",
+      "sha256": "d59b638d958ed689693e7454e2cea7c98ebe681da873d8dddc003c22690c9708",
+      "size": 8535
+    },
+    "icons/display/grenade_launcher.png": {
+      "asset": "e816d8b53a2b5ff7f08ea4a5ca896f7c3e043ae6518a88a32c5cd848c8ac843a.png",
+      "sha256": "f7870e108d2fea8c9b161021fba6cf486aa9184ae08d1bdc1c632807d29307ff",
+      "size": 7259
+    },
+    "icons/display/grenadier_battlement.png": {
+      "asset": "816863ae48a21ae243c71dccc2279735e0b0512d542a753b0315325a9348ac22.png",
+      "sha256": "223bf3453a49f5d74a5c15fb62866b724362193f619d3f9c31b4a4375d28580d",
+      "size": 8384
+    },
+    "icons/display/guard_dog.png": {
+      "asset": "d5f00ea7f3496ee83f4f448aec0c997d05b158737b6b13e235fb9a71a84abda5.png",
+      "sha256": "4177191150cea0c6d9e64eeb26d2ab3d24e54e8a039998098be566f050ff43a9",
+      "size": 10455
+    },
+    "icons/display/guard_dog_breath.png": {
+      "asset": "0c74c01e833a53a441e2f5341226ce9d52d3da137e80f20d22a8bde1f1a94873.png",
+      "sha256": "396519d8ff9bfffda098eb0e0eb7a79565b1fe0dff21783bba89a96d1fb472fe",
+      "size": 12304
+    },
+    "icons/display/guard_dog_hot_dog.png": {
+      "asset": "28887edf5283d57416a4ccf77e5bc3ba1256396f86a977c450c02065cef02a19.png",
+      "sha256": "ebaec1681d79051af210b3877202f6395257a581eea2f62aa60d3319309fd6a8",
+      "size": 11630
+    },
+    "icons/display/guard_dog_k_9.png": {
+      "asset": "86b22608a53f030d42789458f82dd24d28f2fc65a5db3d2b5b260f10053622fd.png",
+      "sha256": "c6019dba4241d288ff3077c848a60a848a0b3fe439e5f3fb200454c89984c4d6",
+      "size": 10678
+    },
+    "icons/display/guard_dog_rover.png": {
+      "asset": "ef4779d7bb973120d6c9ed54003dc3c52a237ebfcf5d584aa9c2afe5c2c2e66d.png",
+      "sha256": "c9d05a522599d99fa41ed22668430f6e62193eb722071751b106886b7777d3f4",
+      "size": 11655
+    },
+    "icons/display/heavy_machine_gun.png": {
+      "asset": "61e623c4cd90b1f53df026d709b00ee788c975d575667823bfcfb3be0db370a3.png",
+      "sha256": "563de7c8af78254c8a086f9b0007b6a1e45eab112b8747ce48917402e4be8673",
+      "size": 8240
+    },
+    "icons/display/hellbomb.png": {
+      "asset": "fef53d93a183af8421fdcfe2f9543ae0d142aab8a8cfaa434fb7f4ccbde9606c.png",
+      "sha256": "8724726bbbc90dd8a359950eedff9a13aaeab6975b22a88e2b79b50478342dfa",
+      "size": 9952
+    },
+    "icons/display/hellbomb_portable.png": {
+      "asset": "00e4041d01806ebf184eaa9510d33c35763aa80c4121cbd92eefcfbdf85ff04c.png",
+      "sha256": "77758940100e7ceef09928aa9746187379f508b5bc507ee262223134986e857d",
+      "size": 10669
+    },
+    "icons/display/hellpod_space_optimization.png": {
+      "asset": "8f1132db3871b3f5f1e4d057133ebe94470adde6eddf6e65595cb946fc07fe80.png",
+      "sha256": "51696700308207624c178fdebff7aa9b30ef412b8ec855f3ca1f6410d3d0a5e5",
+      "size": 2388
+    },
+    "icons/display/hive_breaker_drill.png": {
+      "asset": "a12fd57eb91171ea87577f70bbca3223404d6b73e79e78feb5327c134c723b20.png",
+      "sha256": "a6737d0f0d3faba5675066943367dd8eff057f21a10ed94336b6dd526103a7a8",
+      "size": 9034
+    },
+    "icons/display/hmg_emplacement.png": {
+      "asset": "c2fc4a46c2d463c5d85fc856fa3814b39b2d96042b4adea64926f2d0b577d2fb.png",
+      "sha256": "1b04d7d40b5cbddde49aa81d68faf4c4a3d9112aa67929f17d5c39e80c7db096",
+      "size": 9472
+    },
+    "icons/display/hot_dog.png": {
+      "asset": "59bc976c091628c2ce9b367cb33bd888b84d0d5490fcebab658acd7564d376b6.png",
+      "sha256": "411f1a2d19863c63bb711e2e28f9e9b2467f5c8658e5295f11d0b4dc53a1f465",
+      "size": 3484
+    },
+    "icons/display/hover_pack.png": {
+      "asset": "c56071168783469108f793fe482d8543765a2e22be5e8d7b31eb062de18dd074.png",
+      "sha256": "68958d52e26c5078ba54e0e4e190d91caac5c244ca595f925687b2bd09a66bb0",
+      "size": 9220
+    },
+    "icons/display/incendiary_mines.png": {
+      "asset": "9efb056f84098df75cdfc96b033f6eee1d07acdab0b19a79abbf33dcceff2fae.png",
+      "sha256": "8fa78fab7365c06ebcae161e7178282eeca7fec961ff0a743a2a1fccf05d4ff1",
+      "size": 7385
+    },
+    "icons/display/incinerator_frv.png": {
+      "asset": "63e14ee6665416827880237d475cc015c7b6296c7fcab0f67d2fb273828cca8f.png",
+      "sha256": "67ad527c039e0be4ecf136ee0f4824589cc69411068fb0c55471e97a69082900",
+      "size": 2300
+    },
+    "icons/display/increased_reinforcement_budget.png": {
+      "asset": "9f5e1c9675754211a81c8e04fac9be9a5262891b078f160b858c892e825f7c6b.png",
+      "sha256": "73f6eaaf2590d9bbbc77220d9d55537c90cfce3bf80550b2c8979a285546119f",
+      "size": 3355
+    },
+    "icons/display/integrated_extinguishers.png": {
+      "asset": "7e0dd9d6537f0e1b26672897cec40642ece314cfafc8b3322525c564b8fbd721.png",
+      "sha256": "1b36189be47bf38530680df5e84c392556fcd55c6f6f03cbcb9da6c1c014c2fc",
+      "size": 3782
+    },
+    "icons/display/jump_pack.png": {
+      "asset": "c42cabb7a03d105b1127d37689c1f0fda9cbdfe04f658b66b90a7a1a59dd4179.png",
+      "sha256": "28c632aa3795cc57763be6f6eacb7999eeac24f87f552acbf0b31216979f150a",
+      "size": 10810
+    },
+    "icons/display/k_9.png": {
+      "asset": "4e0e003a8174c5e3b4a3d2fbf02feb7b4d94b20c05dbe9485820f7a8d06a58c2.png",
+      "sha256": "1acfd702b12225b0027be8f49ef51cddb9e12e92d37492b1b99af2e53dbcbc2d",
+      "size": 3319
+    },
+    "icons/display/laser_cannon.png": {
+      "asset": "a2f1fe8effbf3ff21d2beac6bc1890046e53b2410b1554c432a8c121be12351b.png",
+      "sha256": "1b8b99e5c326873171700a7e99e36d4ef1fa4a03f72c31362a80ad3bd427632b",
+      "size": 8999
+    },
+    "icons/display/laser_sentry.png": {
+      "asset": "bdbd5afded38e447ac44f9dab25fee56330ebbeae4d51d0dc48ebb0ed2a9346a.png",
+      "sha256": "add1e5620d9ef56e130df5b9b34faed106fcc65f27c886b2119cb1665c1b11c1",
+      "size": 10597
+    },
+    "icons/display/leveller.png": {
+      "asset": "fc7cc52bf484d4b00cf5645c3749c58d6d2377783777b5c4c9f6be717b241b19.png",
+      "sha256": "2a09bf5ac3c0b187588945225f2b4a8e70ac4c92005a144ceb2619e056c4415a",
+      "size": 3251
+    },
+    "icons/display/localization_confusion.png": {
+      "asset": "b207e295d4dc99407b1884c6261dd36e37c28490d7dd5e969a73e7341d1879e4.png",
+      "sha256": "4eda3fc632680980db9aed7c6628f0a878c7232a76de65e99dc19d1790347c58",
+      "size": 9057
+    },
+    "icons/display/lumberer_exosuit.png": {
+      "asset": "86a584c52435cbb0f13b4ad26b5be331aba87739afb891a98a2db048ca0c5e7a.png",
+      "sha256": "bad1a8ed0cf64abee7502e2cc9e45b47b38876130bf460d04717c912462d59d1",
+      "size": 9630
+    },
+    "icons/display/machine_gun.png": {
+      "asset": "2b6a54a9b94bc10a24a8f2359a62b09f7d2a150705d59c69aaf3a04c68d5527e.png",
+      "sha256": "c39d501515ecb45c62f21dde0d746c585809a7d05a3e9e13fdfd367b337a5d1b",
+      "size": 6009
+    },
+    "icons/display/machine_gun_sentry.png": {
+      "asset": "f822dfd46b1d4a5d58fd58f4cd00c5f383b303abff3fdd32da723ff2fba3a7d2.png",
+      "sha256": "8e413b1c90785e022f60cb732743631bfb9a8e14c96da5f3a3a20f5aae7eb697",
+      "size": 7085
+    },
+    "icons/display/maelstrom.png": {
+      "asset": "5f2be6e49e5d478a8f9f6d92415f31b65d9e72d9626cc3b74277567214c681b1.png",
+      "sha256": "7dad51a39d70ae10a98947500fccce42414f0c932b71ca4585da8ee21d8a4efa",
+      "size": 3600
+    },
+    "icons/display/maxigun.png": {
+      "asset": "b7154bd009475492adaf29fd2f79d076cbe632c8ee4c2f8dfa9a2dd2b9489323.png",
+      "sha256": "a0c3ce64f6dc06fa1b27fd87f78910ff4aed32b2f2b2af3ca7a7a1fa286a29f9",
+      "size": 6330
+    },
+    "icons/display/meltagun.png": {
+      "asset": "326dcca73f08ad3d609f0953e72fbc9aa59ab25096c51597b7849c5835fd17f9.png",
+      "sha256": "795fc585a9fef168c963a4180648c70514c157595a9723b2d38548ccf8afb927",
+      "size": 3920
+    },
+    "icons/display/mortar_sentry.png": {
+      "asset": "61495fbadc8c44a5ecaaaf5013e3fc911ee2a351b3d7c45c1a80f5946069fd76.png",
+      "sha256": "f5c7e020a7aa9c5a51f79389986fa04c154eac35ee2befc8c9c7374ab7aa70ea",
+      "size": 8171
+    },
+    "icons/display/motivational_shocks.png": {
+      "asset": "a01a91962992a8183fb5e73f733c5c89c12c111894d2d06a05f1d7c743d43a58.png",
+      "sha256": "03f5ccd913b16bf16b8d98b4a73e4a36b16987bb5d1323fa608df7fc079df3b0",
+      "size": 6809
+    },
+    "icons/display/muscle_enhancement.png": {
+      "asset": "403dc981739b23ae22c4f2ee95c78cc4ae290f66a8e839dcb62ae61f4830b2f1.png",
+      "sha256": "7188a049d7c320952562479da0d83cf7ac212ea278d77b051ce130a63b4cdfc5",
+      "size": 3927
+    },
+    "icons/display/nova.png": {
+      "asset": "214c8322208c67c5b4de1c962bde983d50e882b4b71798922d4824a20845fe8e.png",
+      "sha256": "974d1b1edb76a00bf9e8b7421479b10edb44875719f47f657940e74267cc74c5",
+      "size": 6738
+    },
+    "icons/display/one_true_flag.png": {
+      "asset": "44f4ea91e995f7d4f247f11d910c78c8089417e3b20bcc1895bac3fd01ddcb9a.png",
+      "sha256": "136161a4ddffc9a49ffdadbe0186fe6efdf10d9ba6e56e4e9bb58f8a34eab742",
+      "size": 7034
+    },
+    "icons/display/orbital_120mm_he_barrage.png": {
+      "asset": "58ec9458609043a0faa31e216348684c29e8affea5274ee255256bcdc1af6705.png",
+      "sha256": "8b8fb7dbf7d21737760bb4327aa944224a5c6414d34b613b310978c91e5f663e",
+      "size": 12476
+    },
+    "icons/display/orbital_380mm_he_barrage.png": {
+      "asset": "bc147a47724655492cc8ed59bfa15b4a179066ec5382a6fabdeb2f50f9c0e134.png",
+      "sha256": "a370770393fdc22b6c3964b16da309799d69f65b4bcf4fc904c8035d10894643",
+      "size": 12443
+    },
+    "icons/display/orbital_airburst_strike.png": {
+      "asset": "efe68e65745825995aeaac5acb2606bf18eceaa0bf6eaf89b8b8ffc670c9b7bc.png",
+      "sha256": "5bdf34e648ecfb44016b5fb22131abeccb23f82bcb61158b993a28d88f999a21",
+      "size": 12192
+    },
+    "icons/display/orbital_ems_strike.png": {
+      "asset": "d88fb1f4cfb4188841bfe84f363171200f45efbec0bfea0ac5b31db540b14e8d.png",
+      "sha256": "7c1cf082d5b921f6d303a82809ae566907245dd6fb993f462600e40d01eba10b",
+      "size": 12688
+    },
+    "icons/display/orbital_gas_strike.png": {
+      "asset": "95065883eda543ddee252b4fc25e9b3f9e4fde1fd3510c61dc638e5cfe8e2481.png",
+      "sha256": "db3581e2d1283721aa036be098fbbe756c7791826631c4e0afacdccecb2eebe2",
+      "size": 12874
+    },
+    "icons/display/orbital_gatling_barrage.png": {
+      "asset": "3205ecd8d040c91f6db5aaf988a9bb6a3da29bcb551ee0fb5839198ccf17dced.png",
+      "sha256": "2f3f5977468fb7ff862930cc41c562158f42217c376c099b5252f0732549369c",
+      "size": 12356
+    },
+    "icons/display/orbital_illumination_flare.png": {
+      "asset": "cc927c54f0540bcd10456b355cfb24f73ece6288528fe6a341c1ffe2023b401e.png",
+      "sha256": "b43d3ea8efffff5ab7c195f61ce0bb50b01a66e0676e7fa4538833e0630f918d",
+      "size": 8150
+    },
+    "icons/display/orbital_laser.png": {
+      "asset": "29cfef6912afa64f3dc0a124ca9eaab7f931028bb97033aef0c3837376465125.png",
+      "sha256": "9bed09e7c93dff2c8140fa7a025f604baf3637f390b19df44a7caf1489c5c6d8",
+      "size": 11114
+    },
+    "icons/display/orbital_napalm_barrage.png": {
+      "asset": "8af67569dbb36eca8ac69000387708204ae9c1372ed4322cb6b80454a16e5bfd.png",
+      "sha256": "23a450ab680abd16f48815ae40849b5c7059673c2dc1179ccfb684ea46751179",
+      "size": 12239
+    },
+    "icons/display/orbital_precision_strike.png": {
+      "asset": "9aa03a99e4a19b9071e7b35ab0bb6e1de00e0cea0dccd0890630d74e82a9c2ec.png",
+      "sha256": "9d830b93d0e75610d108da2c37de48506d517002b74f17dd3b0d520e7ef374e7",
+      "size": 12563
+    },
+    "icons/display/orbital_railcannon_strike.png": {
+      "asset": "6163a1c846f271d14404789b4f7ca5c412b006f31a8cada129998189f897848c.png",
+      "sha256": "699f6ac5250c012f6e4dc2346de7668c63f155edd27eb592cae258aea47f367e",
+      "size": 12783
+    },
+    "icons/display/orbital_smoke_strike.png": {
+      "asset": "9cf6430691f6dfb496b18ff77a21bf6d491c67faf8d573c870ce278349a168e2.png",
+      "sha256": "81e68728b3a8f1de823db2e2faf4b099db3dd9495b845e84ec9af6edd63df633",
+      "size": 12212
+    },
+    "icons/display/orbital_strike_stratagem_fallback.png": {
+      "asset": "3f3b922d54da4b56b736b35a3997b52f19ce696bd8608388ee014f55c98a48bc.png",
+      "sha256": "9184bbc512c4bad818d1e3ea9452dabb552f34b20da477fb8ffc7ff1dd18d5a3",
+      "size": 3532
+    },
+    "icons/display/orbital_walking_barrage.png": {
+      "asset": "6864d318f937f98132bf1b0a9baca052fe39788377dfa306b0a799f675c5f0ae.png",
+      "sha256": "981ec22cef1d3f88506a8aecf6177f7ffb1cfa948b839351e1b47e48b24b793f",
+      "size": 11588
+    },
+    "icons/display/patriot_exosuit.png": {
+      "asset": "bddc2758ae5581c3dfed896f3eba1a0ad3e8c75b507efd802aa9ab5f76eceb4e.png",
+      "sha256": "7efebc7d10346637d5b6f65a4e65ee7ddb8e76e3b2bd5044f4d00898ac2c1843",
+      "size": 8811
+    },
+    "icons/display/prospecting_drill.png": {
+      "asset": "f0a5a1f91b9559c1d2b76214ffc6d91e07cd88d8432f24c1e170b5d33412c8b2.png",
+      "sha256": "a6737d0f0d3faba5675066943367dd8eff057f21a10ed94336b6dd526103a7a8",
+      "size": 9034
+    },
+    "icons/display/quasar_cannon.png": {
+      "asset": "cf6d9c97065ba42f36591c433b638f47712e971d805fa2b065dd670cd01db8a3.png",
+      "sha256": "8f92cdae78944b3612fae236e7aad4c36325ad49563eb18d8b4b0ccdc4390608",
+      "size": 7829
+    },
+    "icons/display/railgun.png": {
+      "asset": "7db963a4bec7db406b023c9c80bd3a2d91685d5a22899530385966e88ddceb39.png",
+      "sha256": "342f78dc46844b5da5b0933cfe5fb76c9d80b1208436968f46a0b47a87ed886b",
+      "size": 5654
+    },
+    "icons/display/recoilless_rifle.png": {
+      "asset": "4873e14fca0896dff732f9a96bca757dabb155497e2e9b3c14be6b7a533e3b61.png",
+      "sha256": "d29706913b75f45dbd25c3d1bdd9f8f5c8b25be4d30ed7aa1595f0b7fa448896",
+      "size": 6299
+    },
+    "icons/display/reinforce.png": {
+      "asset": "28dcdb014b05039efabf17c5b9eb1edc6e1d8296613f4e814f841dc937921f77.png",
+      "sha256": "78737560b3f00812238b8e8ae9fe3f60ae65487f73547f0eb9601b7c14e03b32",
+      "size": 8681
+    },
+    "icons/display/resupply.png": {
+      "asset": "db55ddb64b785bd87490dd4b4cda1ebd35df10cf2f7d3b59f15f0d2ffc067746.png",
+      "sha256": "bedd798ed788f489f104e899fb7b89132260229364e25256163447c80b86520a",
+      "size": 10627
+    },
+    "icons/display/rocket_sentry.png": {
+      "asset": "48c097c8e95aadd73a780539e2206da95c6aa7cb98a54aacafbb6784eaef0319.png",
+      "sha256": "025a4016d6b366d40e183ac4919e274929ccf6ecf518e716bc122cbe33077cac",
+      "size": 8698
+    },
+    "icons/display/sample_extricator.png": {
+      "asset": "84060ef9d81f58fea86c1810a6a655660fa7d7feca09b9b44840165af37a8dc3.png",
+      "sha256": "22d289c9269532f9331062d1d00bb024e9292eb86c18193aebf50a574dce55bb",
+      "size": 9640
+    },
+    "icons/display/sample_scanner.png": {
+      "asset": "82dbd900871d3eb2bac9be99dc22da4a79d749b5f1d7cc0803ccf0a83f00de66.png",
+      "sha256": "7b2dab138693a7b633130fbab68185f306f56e96c06004b69a97a4f8c26c7c28",
+      "size": 4836
+    },
+    "icons/display/seaf_artillery.png": {
+      "asset": "40dab80e59ce1d3818f0c0bdffa52e6499c30549e2a85d2953eabb7211b99a7b.png",
+      "sha256": "31c4f6a37a6402f461f3fbecf6c29f9ad167ed9ffcf246ff316d9e44f74aa392",
+      "size": 12836
+    },
+    "icons/display/seismic_probe.png": {
+      "asset": "94c6f70dca66fcfd4a18a3d8de737250581075b08958422a4924e2fee717488c.png",
+      "sha256": "6b7440870b4088abe9cf9652ef631f232bb68d98e6e2615a082427cfba7da7b8",
+      "size": 9139
+    },
+    "icons/display/shield_generator_pack.png": {
+      "asset": "dbdfba89cb233f07dff56f09323f7ae5763e032fcc7bedf227c048214a424570.png",
+      "sha256": "9a29dd54bd0d64e255a6e38274e0844603eaf2792ea8909ec99dd8bb77f904dd",
+      "size": 9447
+    },
+    "icons/display/shield_generator_relay.png": {
+      "asset": "a55c37d2b2b1567037ec96e17f04c0e774f4a06216efbfd2adbd23236b4521a0.png",
+      "sha256": "31c8b0adea9af4ecb9497480408744a1f35a6d26f5a77ecdee9cb8dd36b62c33",
+      "size": 7149
+    },
+    "icons/display/solo_silo.png": {
+      "asset": "e99845dd6765914025c442a9ecab178bba58d096a9f6a1e80bffddef61335582.png",
+      "sha256": "891536d674d70c424934b42f9108f5bb83ef1c841d55e3d87ee5208387f3ba30",
+      "size": 7856
+    },
+    "icons/display/sos_beacon.png": {
+      "asset": "f657c71b73d1381b5c139900251be6d67f4731ef204089232d8b1a16a71c3d78.png",
+      "sha256": "4aa6bca474279cdc97b3ad9a55292406084541c861ca9f8ff9df99194c7b9f9d",
+      "size": 12035
+    },
+    "icons/display/spear.png": {
+      "asset": "a892523b5b19da655d524f4f1ad41ede1dcd59e1f5e94ee4f26513a8bb78577b.png",
+      "sha256": "5ae862e68cf79655a93f38b36c94b7d1eba05d78c1eb0be7a83bb87d45504800",
+      "size": 5949
+    },
+    "icons/display/speargun.png": {
+      "asset": "f39a653bcb398eebaa7d64f5174cac1a30444f274cc6ca091e710c5cae39cc45.png",
+      "sha256": "913320a0715bc0696be2ad9a655cb2b1bc9c04d5006854733674c6c0ea0cc478",
+      "size": 9783
+    },
+    "icons/display/sta_x3_w_a_s_p_launcher.png": {
+      "asset": "f6c93afdd9d97f36940c8adf7fc9c357359662060bb1fdc76e62557535b4364f.png",
+      "sha256": "c3089acdbe6c31f8226fa493adbf161592fd74b964c596e05b7b0584fbf9c1cd",
+      "size": 6671
+    },
+    "icons/display/stalwart.png": {
+      "asset": "58d20a5766a5dafe4b7d310a3bb41dc861c4f8f2720847580b5cf7d2715a5879.png",
+      "sha256": "6b02e69bb72576fd2966613e090197448810be59d4c95419faafd1521fa0fb86",
+      "size": 5220
+    },
+    "icons/display/stamina_enhancement.png": {
+      "asset": "e7f2471b5e782ad0829f19a654d32d7f4c4ea5230c1358600559645962444353.png",
+      "sha256": "def41c4e99870586e5ec918c55b0da99eda694f1a9b49ab7bedee4b0a9cd29c5",
+      "size": 4557
+    },
+    "icons/display/sterilizer.png": {
+      "asset": "0626a5e0d3b78e1f02a9de814f6038512900943373ff834e2e9c928b260cef90.png",
+      "sha256": "96f705daff369790bee97be8b12122d17e30655f8e31bf353e342bed15f658b5",
+      "size": 9045
+    },
+    "icons/display/stun_pods.png": {
+      "asset": "6964beb1b110ce5e9e3d69ec57f3bdbadffd07bbede5e5d4d0eb7ac6791c397c.png",
+      "sha256": "b5ae928fd0a4b6f4daf94a51ad70cab5fb87d5cfd36fbffbd262b15cc0545da8",
+      "size": 3804
+    },
+    "icons/display/super_earth_flag.png": {
+      "asset": "44719c527c7a2bfca1b36b7453568638d961c0ecc9b24dc833ef319082943160.png",
+      "sha256": "6fc4f15fdf203d117b4ec752d57430598f22193e3f989c7238495b033b47239d",
+      "size": 8643
+    },
+    "icons/display/supply_frv.png": {
+      "asset": "8d068176857e9c911de9c2b10acb723091758cbbf1db563310770ef635374fe6.png",
+      "sha256": "a3b816c9f5b01ab6fd03439ad5b5fa251557773807f78a329914c51cf8beaa70",
+      "size": 1394
+    },
+    "icons/display/supply_pack.png": {
+      "asset": "ff1e973dace38ed1e710d60adcad2921c889ac9c916e874429bb48c4ebd4e888.png",
+      "sha256": "50e6376a7a85439c8d2617d05242aa866f13fccdce2908cc0488da42ae5ffd29",
+      "size": 8803
+    },
+    "icons/display/surplus_eat_allocation.png": {
+      "asset": "737a30e935968cc450eb8ba5a3e8d84878d03dc02126c58fb85f79758901dc01.png",
+      "sha256": "525dc43217e54e931b02240b9f60d2bbd4b69a35ff1a41a391a4d22c3e113858",
+      "size": 8091
+    },
+    "icons/display/tactical_video_camera.png": {
+      "asset": "52a243c49c521fe67e2069761d623118a1305142240b4f6ae3f453d3973b3c7b.png",
+      "sha256": "576b53af30b9e9c86e7fb504c419e8cf29bc71e9c552c873890a9e201b376112",
+      "size": 2672
+    },
+    "icons/display/tectonic_drill.png": {
+      "asset": "b801b7b1bbeaa342618747b54ab3d3bc22fbc97e22d63587fd81c8de5a600350.png",
+      "sha256": "d5d986cc59575dd948f3b81f7081de7d4f28504f96e6575d52aba3aa1d8f6ac0",
+      "size": 8074
+    },
+    "icons/display/tesla_tower.png": {
+      "asset": "29332596064ecb4323722f66980a56f203cc60877a61a8c4e395f47243499ae5.png",
+      "sha256": "c9a31ad169116d8a71a65d37209236d4722804bec8e293a0f7c7966c6937e4ed",
+      "size": 8356
+    },
+    "icons/display/uav_recon_booster.png": {
+      "asset": "91ceb585ec7c367d0aa1f17526e7a135cf285f4806c224d21e5f59be0f2a18b5.png",
+      "sha256": "c777171afa9c726d8ae5beaffd059c31bd2e512ecaf07386e9281f6b43ff23f3",
+      "size": 5954
+    },
+    "icons/display/upload_data.png": {
+      "asset": "06030a20c40232869aabbe268c18a73e923cb4362ec8eb73811caf000472c8fd.png",
+      "sha256": "d55c1f1155f438eb007e9356eebeeb648d6a561455287fd8f0a80959d7500090",
+      "size": 8313
+    },
+    "icons/display/vitality_enhancement.png": {
+      "asset": "0cb70e5cd8501d7afec0387e27be41092de5e0891592ed0c8e7411d4a6a4c861.png",
+      "sha256": "fb3d474d94f510d8de293345e81f462989beb2e4ccad5d429b6429263497a693",
+      "size": 6659
+    },
+    "icons/display/warp_pack.png": {
+      "asset": "5258a04db54b6f8d97a3ea2f952cf650ab82be5b5c2d1a262d3c4f2b6e73d50a.png",
+      "sha256": "0ccd469d4374431547004f3654cf92934033a2e2614df89efd2f74f9f042b0a0",
+      "size": 13023
+    },
+    "icons/recognition/booster/armed-resupply-pods.png": {
+      "asset": "2213e5568dd805db01a81becdb03e473fd37208cf88de4136630ba893250ce07.png",
+      "sha256": "ccabb6bbcadd46c7d31a5f78f7199b4b5a710a73529aef5e8b5a08154447fcda",
+      "size": 5321
+    },
+    "icons/recognition/booster/concealed-insertion.png": {
+      "asset": "d52cbb9823235b7d813ae0b99857ba32c1f39ce12be07a0094aa02289ecf1c1d.png",
+      "sha256": "1b6b979bf45e94b50afa0bdf80ae307b516092facba1dd42c0a0af3dbd76e400",
+      "size": 5668
+    },
+    "icons/recognition/booster/dead-sprint.png": {
+      "asset": "032d75d0e934d39a3269fb4f251fd0bab5a1a5c3c427c875b8b5f91df372d8d3.png",
+      "sha256": "dfa9c50fe9099fba0df3a1e34b14032704f2ceb43acde19162e682d4295fff99",
+      "size": 6466
+    },
+    "icons/recognition/booster/experimental-infusion.png": {
+      "asset": "777f130e07f08c34d1b7f25b1f11ed27a36a0833fc2c9f774add04143df38d4f.png",
+      "sha256": "7c762f7992294d972efeac85e9419ccf2d088f76cb22ab5d6da62bb56783dcb5",
+      "size": 4648
+    },
+    "icons/recognition/booster/expert-extraction-pilot.png": {
+      "asset": "9ee58bffdd0c910c682ceeaa5cfe9f5683e509a2f80c13ce6385f7830923122f.png",
+      "sha256": "791894bf4721bc71fd7125932f54642ce6d7e64caffab01919a48040e8c2d50d",
+      "size": 6745
+    },
+    "icons/recognition/booster/firebomb-hellpods.png": {
+      "asset": "3291248ab5a752262eb3a9fbbcff609eff6224194f4832ec872351adf4d1afb8.png",
+      "sha256": "12f6a0481e130700333f45c7bbb28172feffee0cb5874f6081657c00dd3185c1",
+      "size": 5727
+    },
+    "icons/recognition/booster/flexible-reinforcement-budget.png": {
+      "asset": "6dd75a13b56835a3de06e45884168fa80139db574a0216e08064efe004fc3a99.png",
+      "sha256": "98c0ad468ea1136cd987482a2d60b8bd0886374830305a63eaff5faed383b862",
+      "size": 5836
+    },
+    "icons/recognition/booster/hellpod-space-optimization.png": {
+      "asset": "b1b9aaec37fa33ecc27425e60782f1f059bd4ad56a05ad9e58db87181a01a15f.png",
+      "sha256": "e32b915b3bb2a79f6e012dc4eafc66da4603e20a35f54ff1bda74b9f50dee8d8",
+      "size": 3410
+    },
+    "icons/recognition/booster/increased-reinforcement-budget.png": {
+      "asset": "18f1adb358fb183c94ff32beb366015340f39de3a6ebfa74e40fcee4c0061570.png",
+      "sha256": "4d16cf00594a9d2b024633b54ba5aa312f969189d1c27387b7a05637a377cddc",
+      "size": 4706
+    },
+    "icons/recognition/booster/localization-confusion.png": {
+      "asset": "fad3543c307761426e096e00eaa7380885d7faacae41085c3d7bc20d76eb0210.png",
+      "sha256": "4eda3fc632680980db9aed7c6628f0a878c7232a76de65e99dc19d1790347c58",
+      "size": 9057
+    },
+    "icons/recognition/booster/motivational-shocks.png": {
+      "asset": "8499c65d19e4f852630dc155d8a99550fa947ab1ead825fc8312a737395824ce.png",
+      "sha256": "03f5ccd913b16bf16b8d98b4a73e4a36b16987bb5d1323fa608df7fc079df3b0",
+      "size": 6809
+    },
+    "icons/recognition/booster/muscle-enhancement.png": {
+      "asset": "99be1eec44f9df3ce96d94835166cfb2a45b03749e260b68f2cca6900240b203.png",
+      "sha256": "97d4b11b34c5229b07798228e254b1416ddaffbc81dbebcb877bdccd40e81e25",
+      "size": 5295
+    },
+    "icons/recognition/booster/sample-extricator.png": {
+      "asset": "3fcd34a1308bd13f050a9b17238e57564d5f0076e3c6ef270f776cc344bedcae.png",
+      "sha256": "22d289c9269532f9331062d1d00bb024e9292eb86c18193aebf50a574dce55bb",
+      "size": 9640
+    },
+    "icons/recognition/booster/sample-scanner.png": {
+      "asset": "30d2337fcc5eca8999895d1937369c0dcbe48ec82e961b906b95dc017da60896.png",
+      "sha256": "740d6eedbd5a5d51d8fd3215d47258227f0139d940d5b8417c92cfdd31a37add",
+      "size": 9116
+    },
+    "icons/recognition/booster/stamina-enhancement.png": {
+      "asset": "b7bd01c7b765855e25f748b279fa650044622b1f106f7ca04fcc0603ea34eff9.png",
+      "sha256": "def41c4e99870586e5ec918c55b0da99eda694f1a9b49ab7bedee4b0a9cd29c5",
+      "size": 4557
+    },
+    "icons/recognition/booster/stun-pods.png": {
+      "asset": "156a3f675470256f0f139d6c6f709e030be9233399325ec5d770a74ff80b65f3.png",
+      "sha256": "68fff8ac2b0edc8d7b93f64a98119ea2dde66a484c5199d2e90512fc327ba0f3",
+      "size": 5394
+    },
+    "icons/recognition/booster/uav-recon.png": {
+      "asset": "cb549c3221956f07efd53f0c9537c70f7140f90ceaae3a851e5dccd54e2052ef.png",
+      "sha256": "1b5d8073c23512eecac993120146e778099849ad334e9942cb7d1259c8d38ffc",
+      "size": 7434
+    },
+    "icons/recognition/booster/vitality-enhancement.png": {
+      "asset": "2b6fa94b43964d2edf54bbee5ad242e111b2da44d296d5c218fd3b95ef1fe710.png",
+      "sha256": "fb3d474d94f510d8de293345e81f462989beb2e4ccad5d429b6429263497a693",
+      "size": 6659
+    },
+    "icons/recognition/stratagem/defensive/anti-personnel-minefield.png": {
+      "asset": "a2ff13669b46042eed5e964cad717cd9f68027cf145c7838f3be0592afea39b8.png",
+      "sha256": "a0ce0b18c220707becde0e949caf7545ae2362d5a966d02439c3659819c93b43",
+      "size": 1576
+    },
+    "icons/recognition/stratagem/defensive/anti-tank-emplacement.png": {
+      "asset": "ce3127f547d1d435fda693b82f628ab1951af78c19f0aff36156529c8b5fc10e.png",
+      "sha256": "43fc2adb6ce14cc3376638b62d774fcfdc2026b4ed92ab38f2092a892cc4b149",
+      "size": 2835
+    },
+    "icons/recognition/stratagem/defensive/anti-tank-mines.png": {
+      "asset": "e8624b9dcab5f8f40866c034242f82783871e971c9fb3a913b951e5d9fe7603a.png",
+      "sha256": "a01702fb38273f63a0936a376a6a49bbecca83cafda03e1149fa69fe823d6755",
+      "size": 2807
+    },
+    "icons/recognition/stratagem/defensive/autocannon-sentry.png": {
+      "asset": "c0bd2dd694d60ab7729bae488f5f5839075cb4da31b5d6bfce556f52493fcb6d.png",
+      "sha256": "29fc1eb1c200d0ac8b90d29eab5431177992a50b36e5ed47767df2dcee8a5080",
+      "size": 2919
+    },
+    "icons/recognition/stratagem/defensive/ems-mortar-sentry.png": {
+      "asset": "9bb6f97dd8777c2bd1a6148726e610bf42db9fbe28071711984305c8113ac613.png",
+      "sha256": "55050dff07443eb54160e6b7bf8ea5b5fbea92a8f709e5ac8e0c66de046b92cc",
+      "size": 3617
+    },
+    "icons/recognition/stratagem/defensive/flame-sentry.png": {
+      "asset": "ec874fd136d37e442a1957fbb754553aea133dfa6988f4ddcdc8a7ff38a68125.png",
+      "sha256": "1134fa50c1e431d7e22c38cbf12c5285a3d103ff7b4c6f370dcbaee9ea3b9fd5",
+      "size": 3888
+    },
+    "icons/recognition/stratagem/defensive/gas-mines.png": {
+      "asset": "b3de9e9f051ca9e1c12cb0dacc1be79defe6cc04a15e30adb6b9e715f6f07657.png",
+      "sha256": "dfcee3e53efa41efcbe10fdd5368625451a4a0845ca4d6f7ec6db9252a98e9e2",
+      "size": 3722
+    },
+    "icons/recognition/stratagem/defensive/gas-mortar-sentry.png": {
+      "asset": "b6a9d4d25f48269f6346a964b2ac0fa0066297eb51f0286b7281b47290a26f96.png",
+      "sha256": "050e2509f4d712dcd8e41cd8ff442dedbf6c2f2ece7640e8bafcf003ef8439a7",
+      "size": 4509
+    },
+    "icons/recognition/stratagem/defensive/gatling-sentry.png": {
+      "asset": "fd4e6542319cfa4efcda9a4bcea32f2764ac449fe9e7d5c7fd8063d7df595b6f.png",
+      "sha256": "3a44f75ed1e6b922a2d36948f1b2cd94a7fe5169bdc9f39cf7e6f5af7ccd44b9",
+      "size": 2693
+    },
+    "icons/recognition/stratagem/defensive/grenadier-battlement.png": {
+      "asset": "13316275d05bb8ecd1c1fed1da735cc9d18de851ee99a55f6b107753564a4015.png",
+      "sha256": "8add4a78fc8ba4a6689b9b3b2895a318a358254a9463aa54d33f3ccc99814ad7",
+      "size": 1673
+    },
+    "icons/recognition/stratagem/defensive/hmg-emplacement.png": {
+      "asset": "3172d9f4c602e45302a068daca4859d2bf4a722e2bc40328f75d4a29966a496f.png",
+      "sha256": "6f3e6fbc9ad0e59ab7914bd5f7e0067775cfcdd79c28dc6de3d6360cb6be2dc6",
+      "size": 2848
+    },
+    "icons/recognition/stratagem/defensive/incendiary-mines.png": {
+      "asset": "2858368fd8ee9fff7fcdcb9a1f33fb6440ccb6ea40ed271bb4529fbe94ce638a.png",
+      "sha256": "501310d9c4117d936cd0150bc706346d0de691b840622245519fc9a702d0502b",
+      "size": 2688
+    },
+    "icons/recognition/stratagem/defensive/laser-sentry.png": {
+      "asset": "21fb8b3d9884267e217f8b0d356dde15021f4d7c7e1bdd1c3ad4346c5b21b901.png",
+      "sha256": "48984ef87100ade89de3fd082e2998cf209c389de1e34f228c5912cfb82da6ad",
+      "size": 3541
+    },
+    "icons/recognition/stratagem/defensive/machine-gun-sentry.png": {
+      "asset": "2afe7aabcf19fa657944d0607fd3da38fbcb98b90951a211d6f383c81a7b6e3d.png",
+      "sha256": "19fa02cff74a2fb9a531dd4c1ffb71f7f846aeea530cd61fa712ba9683301340",
+      "size": 2409
+    },
+    "icons/recognition/stratagem/defensive/mortar-sentry.png": {
+      "asset": "ef0d9148fe454a2ecd7e4214028250e4df4da156c3c33f2ce889364b14f73e2c.png",
+      "sha256": "14842a3d9fa212b6947e7a742bc744fd6a26d8a7562a2c54cc0bf28eb33c09d0",
+      "size": 2861
+    },
+    "icons/recognition/stratagem/defensive/rocket-sentry.png": {
+      "asset": "7220c3b5271b1cec57c2c80a905357fb980026ed434e589e60c99862c959c998.png",
+      "sha256": "4394decde372df2ce17d3a659ba067924955aa1bb8663560cb167d3f4b86b4b4",
+      "size": 2392
+    },
+    "icons/recognition/stratagem/defensive/shield-generator-relay.png": {
+      "asset": "a49aea5b810cbc19e2454a2f457b50f28c6bf82b2dafdb214164c9d71751a343.png",
+      "sha256": "4d10c13fe79154ed3eeccbdb710e7318931f7658f6e37f11e95d193e9de1b801",
+      "size": 2908
+    },
+    "icons/recognition/stratagem/defensive/tesla-tower.png": {
+      "asset": "cafcf97917e534cd8823c6e5426ba273a1ad0b8bfc04bccc02cce05b6b4e7bfb.png",
+      "sha256": "204b4134d1c6ef666f9b00e290e227415ee4866b7e123612f572fde79a48ea5d",
+      "size": 2835
+    },
+    "icons/recognition/stratagem/offensive/eagle-110mm-rocket-pods.png": {
+      "asset": "11da6aa53df6bdb4b1c43eacd728f8690f382079557dfaadc52d2829dc61248b.png",
+      "sha256": "996fe14541b410647719f173aed2edc8f9f26d507b61c58318b13a397cca1577",
+      "size": 3554
+    },
+    "icons/recognition/stratagem/offensive/eagle-500kg-bomb.png": {
+      "asset": "6c2a56f509c645d8e2300a93803c6d89eaceac6f93ab04fdcf03b2506646b98c.png",
+      "sha256": "2028f6742d3c08134c4d8107f088312338bd7aa6968e396622bd9472e42f2ee9",
+      "size": 3470
+    },
+    "icons/recognition/stratagem/offensive/eagle-airstrike.png": {
+      "asset": "80f6f8949f55f4bfe6eb4f863d05979ce134088ed52b4728b83a9f2c1df45e57.png",
+      "sha256": "cbf9cb1cfc8aae6346ac0670b30aeac3fd25821533805e9917a22766981360a5",
+      "size": 4598
+    },
+    "icons/recognition/stratagem/offensive/eagle-cluster-bomb.png": {
+      "asset": "e0c32214200bbc341d56f9772003040fda18f7c4515a888672e58c0bdfff905e.png",
+      "sha256": "c4be46e371a480f30b00e8ec60a065073396ad3b0142844c873a999192f32d66",
+      "size": 4060
+    },
+    "icons/recognition/stratagem/offensive/eagle-gas-airstrike.png": {
+      "asset": "c6ce63815b042538640aed16ee1cd83247145eadf01b06d7ea5a0f664574d1d4.png",
+      "sha256": "aa7015e1623f62fc42faa3d38525325e33e3c6cc15eb6b71a1e0ee84f072ebd6",
+      "size": 6104
+    },
+    "icons/recognition/stratagem/offensive/eagle-napalm-airstrike.png": {
+      "asset": "287e07673cc7c4491dd7813648e43cece9a789daab22101883c2ed6e32d7b055.png",
+      "sha256": "5f7acea290ad2cbd71af932a039fcc65d4b4c2082447a4fa66d73fcc78fe3a23",
+      "size": 3633
+    },
+    "icons/recognition/stratagem/offensive/eagle-smoke-strike.png": {
+      "asset": "2013b67bbaf7b781740c9ad9baec4f1a980c7129fd6a0c7b4c4ae3617c708fc3.png",
+      "sha256": "b6c2440e7a16eb963d86c1bc306a0a35e40c2b72329052b38c170dfb0c81434a",
+      "size": 4013
+    },
+    "icons/recognition/stratagem/offensive/eagle-strafing-run.png": {
+      "asset": "e4a552950907b98bf3ad1339e07e748562ad65617c6fc67f7aa47fc9ac3b7958.png",
+      "sha256": "bb3d77e7758e963625ff684dfa985798bfd6bf8c09cae0aa276b951223ffeadb",
+      "size": 4431
+    },
+    "icons/recognition/stratagem/offensive/orbital-120mm-he-barrage.png": {
+      "asset": "fc79c56856d0d843644fe54c16d50bee705fbecd3c14346f2953bbb8a41ba8ed.png",
+      "sha256": "1ab090a41a370f100e9587e4ab9ce83c6d1fb7f496984c8e07ab80e988eaafb9",
+      "size": 2816
+    },
+    "icons/recognition/stratagem/offensive/orbital-380mm-he-barrage.png": {
+      "asset": "d71f34a389d84143291cb9f8746468519106556d5f6615e8983c4b8ff74f8a5b.png",
+      "sha256": "5d1222f9b5279744cf4d9f073393530a2467b756b478578ba4cb562c7d201b90",
+      "size": 3113
+    },
+    "icons/recognition/stratagem/offensive/orbital-airburst-strike.png": {
+      "asset": "6cdb4e452d364707c36f7770e52e924e504dacd24439eb2721c67f8809d21e4c.png",
+      "sha256": "59001c827ab62a4a2f75f4735a183d6b92732466f82e1633de1790e7a2237cb6",
+      "size": 4696
+    },
+    "icons/recognition/stratagem/offensive/orbital-ems-strike.png": {
+      "asset": "47f78c18ce4e2fa99a693db44cea20e18420ca2b0943714a33d8e9e2c929bc1a.png",
+      "sha256": "379bbd1e741212d20a96928776513a2089af7ecaf0eb91ea439616e3924c3679",
+      "size": 4810
+    },
+    "icons/recognition/stratagem/offensive/orbital-gas-strike.png": {
+      "asset": "91bf9eb7e80d858fc6a05b807723f14182669f69edc26e172a6f0116552a1259.png",
+      "sha256": "ab4b5268fafbad4454f9ffd2d83dcc7dce6a9625b9c320d6ced2f6df4f0b1ce4",
+      "size": 4185
+    },
+    "icons/recognition/stratagem/offensive/orbital-gatling-barrage.png": {
+      "asset": "f700856cdeb676a93c200e3f158479da35ece945bc15359e682ae54e583dae7e.png",
+      "sha256": "85c3d239942901e5f0e060c852fce491022ada7abf3f6c9ca30ae30ae7759e3d",
+      "size": 2869
+    },
+    "icons/recognition/stratagem/offensive/orbital-laser.png": {
+      "asset": "2e435549e98b417c08fa1ef08ce3b55864ceeaaa5218841a6b88bbe9aee53451.png",
+      "sha256": "b6b5fb43bc88452e27a43a612507e401137ce79c3b49082c534ea59718eb17ce",
+      "size": 3663
+    },
+    "icons/recognition/stratagem/offensive/orbital-napalm-barrage.png": {
+      "asset": "f3c4dd5b37041e9a62fbf997db27722c72e1403c6c96dca866b626c32c9a6e09.png",
+      "sha256": "aec19d852dbb170470bef4960b2e31a95bcd9cba5f0c62f16c77a4e616fe8e62",
+      "size": 3914
+    },
+    "icons/recognition/stratagem/offensive/orbital-precision-strike.png": {
+      "asset": "a57dc99f8e24cda1a6e88af914cfaef840a504d7589843e72a275772d8ad1cf6.png",
+      "sha256": "3a47453ebd119960c67f866fbd346d63c261027010ceae798eb3e467639e3eeb",
+      "size": 3756
+    },
+    "icons/recognition/stratagem/offensive/orbital-railcannon-strike.png": {
+      "asset": "8b2e370eeb8bb78a1732ff4ba88184b3eaa484be87d9035a9f201ec7348977e5.png",
+      "sha256": "ea0a0377b0d07230e1e2a554972231f9f2aef4eda93042228e4b6093a78cc987",
+      "size": 4222
+    },
+    "icons/recognition/stratagem/offensive/orbital-smoke-strike.png": {
+      "asset": "89a6e4053167c2f897b71b2117328efd6647a3b006956e18e67a2a3ec6d7f5ad.png",
+      "sha256": "0dceb95e5fed0c4120c35ee3d400e9168228f9ac6692ed2dfd0f1eda75796fea",
+      "size": 4244
+    },
+    "icons/recognition/stratagem/offensive/orbital-walking-barrage.png": {
+      "asset": "e4edcb33a875ce05151816d04e513b4a93ef6c4d308bf5c4f6b6a4ea406d1514.png",
+      "sha256": "d5b2a32801f75ff52f682b7c6f1a5e9af58b973f0fcc2c83538624b15bad8fd5",
+      "size": 3534
+    },
+    "icons/recognition/stratagem/supply/airburst-rocket-launcher.png": {
+      "asset": "4135960f0dec56d49d8f8b829da3a08fa6111a659e55e3c2732ea0a982572b69.png",
+      "sha256": "8604a1ad017a8e6d0a7f7d2c1e27c5fda6783b92f3aee9e2cd323a88d74cfed0",
+      "size": 5731
+    },
+    "icons/recognition/stratagem/supply/anti-materiel-rifle.png": {
+      "asset": "7ef6fb5c6dacd447cc50ffbce7adc1de90c42262333dc1a3893530983e04423e.png",
+      "sha256": "63fc219495113d3148fbb19349aa4c57b4d0d9c0cb98b65e9c53e5caad61a7a0",
+      "size": 3561
+    },
+    "icons/recognition/stratagem/supply/arc-thrower.png": {
+      "asset": "083e728f36f0380a685ef94891a838630b55b7fb3e4fb84168c27034984c6f6b.png",
+      "sha256": "44b9916f836515d27fcebbb686aae75fc86e21689de87ae5c8286842144c5cbf",
+      "size": 3172
+    },
+    "icons/recognition/stratagem/supply/autocannon.png": {
+      "asset": "bdb7f5ef0dc0cf1c4907e18cb6a85a28d820f46636c563cdae68120603aa3e43.png",
+      "sha256": "f286dcabf745f9092887c0fd743592b7ed302f5544ca794e54f99ec56dc977f4",
+      "size": 2545
+    },
+    "icons/recognition/stratagem/supply/ballistic-shield-backpack.png": {
+      "asset": "4fe9efdac619f7937ea146810542e33fdc7d4f4126d4698bf4813959d0abe209.png",
+      "sha256": "8c776968ea72225a14c1676846917edca2206f5bf1fb4e99882963be4b66079d",
+      "size": 2180
+    },
+    "icons/recognition/stratagem/supply/bastion-mk-xvi.png": {
+      "asset": "bedc6cf21258c854af06ee1407b75a70e5d1ca037d11587e8a70aa23517aee8b.png",
+      "sha256": "ca549c903c8d860bc9cba32936528ff9697e4ab57d6ac540f58dd02871ec0a1c",
+      "size": 2033
+    },
+    "icons/recognition/stratagem/supply/belt-fed-grenade-launcher.png": {
+      "asset": "d8610123f8788f2b1e8f0ed4ca05c4f38c7e7e54b6e4405071a1a0b4a5c2e41a.png",
+      "sha256": "cf6e546545ecf8d167edd933d914bc0b5b8fcf3f897f84126cd26b5d41f9d8cd",
+      "size": 2605
+    },
+    "icons/recognition/stratagem/supply/breaching-hammer.png": {
+      "asset": "e86e466b41d38a2387487f76ce3a46ae786ed43dd0fe556f7b99825e7b73fdcc.png",
+      "sha256": "09cda8f2d20585e7460bdde1ea09d14a1d7c683705cb8661e96f0351569b61ed",
+      "size": 3190
+    },
+    "icons/recognition/stratagem/supply/breakthrough-exosuit.png": {
+      "asset": "b5f339339d1ab6f9a853755495f183288f0a0f969b1582551569ceb341a859a0.png",
+      "sha256": "f8bf73b1a40300fcb221d3408ec2d527b2c43c0651cea61763cf8e25e7d5c651",
+      "size": 2303
+    },
+    "icons/recognition/stratagem/supply/bullet-storm.png": {
+      "asset": "d1f130b60b9de31242ef13a24bacdb42079309a04d4de514cdbaa3dbbce1c6c0.png",
+      "sha256": "79f9469e4b0d7fefd54b593c9d56247317fd3cab78c7d4d144439ad4caf1db9c",
+      "size": 3966
+    },
+    "icons/recognition/stratagem/supply/c4-pack.png": {
+      "asset": "1920b2f4cdb8b70670f96df19f87af9d8a5999239250771697b8a3ebe28d1736.png",
+      "sha256": "e7ef83e5648c60fdcf175c567db5dfb1f830cabbdeb7df8f7cfa78a7bb94e8bf",
+      "size": 4747
+    },
+    "icons/recognition/stratagem/supply/commando.png": {
+      "asset": "20095af142dd3be99bcf67f41047e858f671aa9cefa6d2a7bf21c87158946c6d.png",
+      "sha256": "62e61392144681f430870026bc27a70909745698841f73eb4dfc6e07b49761fd",
+      "size": 3163
+    },
+    "icons/recognition/stratagem/supply/cremator.png": {
+      "asset": "f7c017dc9bacbb1037c0bd33a4c97600dde6268276c199940f60fb3258f17652.png",
+      "sha256": "07a20615c90fb63b98b657d48cb08360a756cf069ea332cd797e465abd7600ee",
+      "size": 3527
+    },
+    "icons/recognition/stratagem/supply/de-escalator.png": {
+      "asset": "e9968de1146d9ac89e375324b633201d67a7512bf854d208396676f527ae7bb0.png",
+      "sha256": "bdbb918e9de6721011620a4e455f9286fa819ee35bdfb7f947441e9d761e4903",
+      "size": 3259
+    },
+    "icons/recognition/stratagem/supply/defoliation-tool.png": {
+      "asset": "e8c9564aedb9e8aa6ccc7c294a07b0f4eda49fefe35889acd5ce22665ad0466e.png",
+      "sha256": "36d884c42d192f6b762ce283426ac0c822e23da5839da715995b5c954a022a33",
+      "size": 4576
+    },
+    "icons/recognition/stratagem/supply/directional-shield.png": {
+      "asset": "b115f442bbe287db935bf0c842662deb8ccd2628829db9101cae4f9e292fa29d.png",
+      "sha256": "3da98825e0eb541735d25bc23d7972b99da0e11593b1cfd388f239ba3b130aac",
+      "size": 3122
+    },
+    "icons/recognition/stratagem/supply/dog-breath.png": {
+      "asset": "ec9efa4ae832b096fae651b04b0d654fca7e720738522973e65e767bff1e8593.png",
+      "sha256": "57878f2236e0fe1dcaef5e2758db9c40f4ac3af7cf432829f151bdeea2b4fb61",
+      "size": 4333
+    },
+    "icons/recognition/stratagem/supply/emancipator-exosuit.png": {
+      "asset": "edcd0334e2ef05d9f22953c36ac30cb0f6ae03fd936db3098358aaad9ac3bc28.png",
+      "sha256": "af2a5798055fb84fd131bd0a67bfc042b3d9710299157229bf674f9fb21de8b1",
+      "size": 1905
+    },
+    "icons/recognition/stratagem/supply/epoch.png": {
+      "asset": "2489a0d780b2738a50cee426cb84ec12b6320191df38c76e9d4f0cf72318813a.png",
+      "sha256": "384af4201d45b54282cca3469185a1bbb108de5d80b203249cdcf59ac06f24ce",
+      "size": 4868
+    },
+    "icons/recognition/stratagem/supply/expendable-anti-tank.png": {
+      "asset": "c67d0fef6e218a1176a7bbd038d865122ddeb7df62dad5edaef3d3c9e946abc2.png",
+      "sha256": "59449b5f3fcc686a7f8ad35766a955fbf9ceea56ba14c1d824a19c2a648631f5",
+      "size": 3542
+    },
+    "icons/recognition/stratagem/supply/expendable-napalm.png": {
+      "asset": "3c73008f2a47d39fed2ebac0f98829cbc27519cc219377e51f19ce54da7dc786.png",
+      "sha256": "1043dc267821a7c17b82ffd91b2932414617f365e3e17c5d243fa64c0d07317c",
+      "size": 4667
+    },
+    "icons/recognition/stratagem/supply/fast-recon-vehicle.png": {
+      "asset": "2a8702107f15f3c9bd1ffaf27954d3b6cd1195eb59a7f7759939dff0a5885a2b.png",
+      "sha256": "797c43ef0ccebea0e53700da70390b7ee1b00b7e1f172b2d157f64bd0ec301c2",
+      "size": 1780
+    },
+    "icons/recognition/stratagem/supply/flamethrower.png": {
+      "asset": "b130412d3edebc138df4111dc7f9f3c6179d78ea858b68afee46ee4d79b60c78.png",
+      "sha256": "73b8c605b5737cd5c067fbd9ee3957152939d285c5740e59540e9977bb9ee5d7",
+      "size": 3189
+    },
+    "icons/recognition/stratagem/supply/grenade-launcher.png": {
+      "asset": "e4141a65271255729823f65575696da4919c238d777ba56b8dd653527e8d6546.png",
+      "sha256": "34e4a23025048e9adee3cfb47eae8d64359371d66c1aff96d7e9f8686c7f9c4d",
+      "size": 2585
+    },
+    "icons/recognition/stratagem/supply/guard-dog.png": {
+      "asset": "581de73b224f815af375823bd223fae92670719be75f60fd247af4202785de20.png",
+      "sha256": "9c63bf8d465bce56cc2954b97914835a666907896da4d79bc20d9792d5aac33c",
+      "size": 2719
+    },
+    "icons/recognition/stratagem/supply/heavy-machine-gun.png": {
+      "asset": "22e5c3fea17bbaee7179a892d522e0736f51a75b51dbe713dd3cfd679406206f.png",
+      "sha256": "673aaa69a35d26abaab26b40fdbe1b58e47cc7f41d529b7f67caee254be725fe",
+      "size": 3294
+    },
+    "icons/recognition/stratagem/supply/hot-dog.png": {
+      "asset": "cda6d36ca72a17fc530f4c2d2ab29cab68a6de8940e275be3067f8ade613435d.png",
+      "sha256": "e9815803a00a3dfe145e225823745e3273ac8704b05530f7f11b0df150662fbf",
+      "size": 3608
+    },
+    "icons/recognition/stratagem/supply/hover-pack.png": {
+      "asset": "ef9d16cea4eae53eb222b3941f9f2bf62fde8e2aaf977d47de9f1982ad0cb060.png",
+      "sha256": "516ab17241bbb50ed654d129ec1a33e84905f98e76f30fc418ba13bc1c1493f8",
+      "size": 1245
+    },
+    "icons/recognition/stratagem/supply/incinerator-frv.png": {
+      "asset": "394e46b1a04f483eb4a4019c7518cfcedc9a1fb2feae44b0d2a428638c6e51cd.png",
+      "sha256": "1840f3a56cf82fde1fa7b4a223ebea105dd6d34f7d5f18d5719d1ab1b23b8423",
+      "size": 2150
+    },
+    "icons/recognition/stratagem/supply/jump-pack.png": {
+      "asset": "07bb6da487bcba64a9ba3fe0d36e4eb6645420eab26608278cdc776e6ac75ad9.png",
+      "sha256": "266fe2ca7d120861f1e65836c7a26ca683f0ebf6904e05e29b92aa138a4318c3",
+      "size": 1448
+    },
+    "icons/recognition/stratagem/supply/k-9.png": {
+      "asset": "953a1132343fde4c8e487926c41c9216859118c72741a28a095ca1dcf02cd751.png",
+      "sha256": "837bb12baa925637cfb403ea454dca8bfa5377deb2f3b3aceb9e05b22279abb3",
+      "size": 3758
+    },
+    "icons/recognition/stratagem/supply/laser-cannon.png": {
+      "asset": "99d556fea97f11d6d64220e2af38847af2c75c848eeaec28722a9974abfb4677.png",
+      "sha256": "aa9e8e54214f0356ef5cc4fb2c2ff69a8abcd988a817bb157966146998f7325d",
+      "size": 3350
+    },
+    "icons/recognition/stratagem/supply/leveller.png": {
+      "asset": "1bf4597ef83786f31beafbad15fd891c01a430d1604e51c4f00c9d5037a81551.png",
+      "sha256": "9b116ebeae215b29c29d8c8fe1190dab25b645714352f4ae59c459143d87cc4f",
+      "size": 4440
+    },
+    "icons/recognition/stratagem/supply/lumberer-exosuit.png": {
+      "asset": "214b5ef4d3460408cba1528421a12415a65dc5c1c796ba15b5b550a8ebfb080e.png",
+      "sha256": "4be153ae76c191602f27f5129bf135b9bfe0cd1763e19f4e1487e65bba88ceff",
+      "size": 2412
+    },
+    "icons/recognition/stratagem/supply/machine-gun.png": {
+      "asset": "e393b8de7e3d2684ea0fcaa25504353d01158f0b0e45c2472e597cab9e600393.png",
+      "sha256": "3c9ffb94c2786c65b6cfb523b8bef122b965d6fcc739c7251faade0a320d2679",
+      "size": 1892
+    },
+    "icons/recognition/stratagem/supply/maxigun.png": {
+      "asset": "3434eb68dbf77b9688e9b6faa05bca52853f767778e3d55dbf4571e7cf558cba.png",
+      "sha256": "0a77f349b3021e523ba1fd13ff0ea094632479c93cd2d0ad630d019c177617a8",
+      "size": 2847
+    },
+    "icons/recognition/stratagem/supply/meltagun.png": {
+      "asset": "8eab07ef484a46dfa824335012b190ed20db6a26fcd5356dbf5e7b3f2c67bbdf.png",
+      "sha256": "5df5a41f7b1b0bb5e17b7a846951bb51ab4ad8f5f8eddf812e127bf75f25fe96",
+      "size": 4350
+    },
+    "icons/recognition/stratagem/supply/one-true-flag.png": {
+      "asset": "292e6b06f578e79f2990cce0a04c1a0eaa2e953ba4e9090f0a0cf130c98169ba.png",
+      "sha256": "f78409b7a1256154fb4ab109012e67ed231fdaf832e628c3e5a6bf3966ba76bb",
+      "size": 2531
+    },
+    "icons/recognition/stratagem/supply/patriot-exosuit.png": {
+      "asset": "54d610de22d39f095874b8dcdb1df52249d297afc16e6964ef5209dd5d297a84.png",
+      "sha256": "b55769c62b656d7e19ede162f2ff0a01fa8556ffaa8c949fe07f8a640cfb7ec8",
+      "size": 1652
+    },
+    "icons/recognition/stratagem/supply/portable-hellbomb.png": {
+      "asset": "fdcba29809eb36cef5907d50a827724bbb0ebae64e0547a542bf1ef05d0d5f3a.png",
+      "sha256": "2de23811948b165467920421195df41aa394694db403ed7b922694b957b4255d",
+      "size": 4318
+    },
+    "icons/recognition/stratagem/supply/quasar-cannon.png": {
+      "asset": "2c77bbdfba798a76dbf28458798a81761a40948c0abb6c8e530c235235ca2e60.png",
+      "sha256": "4b08ca37c633eeea9e88d4fc7f4a8621a02c4f523943c74fefbb21803aac5bd7",
+      "size": 3338
+    },
+    "icons/recognition/stratagem/supply/railgun.png": {
+      "asset": "641e61572068ca7e75085f0861d5dfaeb2042f3da1f7776370f99a056815aca4.png",
+      "sha256": "113997da48ed03e5ae3e6d87e913d52203423365264cff3d06ede2aa043dca1e",
+      "size": 2266
+    },
+    "icons/recognition/stratagem/supply/recoilless-rifle.png": {
+      "asset": "50b59b70e23537f02ea3479cecb8b624018f46e56fa74fc7c5ca5c785f0a99aa.png",
+      "sha256": "00584fc4a462024e335532c1ee9a5322f1a16b2e292256983681e07df0e86af3",
+      "size": 3202
+    },
+    "icons/recognition/stratagem/supply/rover.png": {
+      "asset": "0d63826d7d7248e9ed585db037ff7452954fa1bebdfeb70345b752938a23a6cb.png",
+      "sha256": "dace4bf38f67d2133ebaf847aad8ddadcbcd9146f7c7d4b73cb3c59efefe9d3f",
+      "size": 4101
+    },
+    "icons/recognition/stratagem/supply/shield-generator-pack.png": {
+      "asset": "aa2d00255e74439ca09cd38ff51dfeb20223579e2461baa1fceb2674e1dbcd16.png",
+      "sha256": "72c9fdc4ef2ef986db71a054851103fdce5a53a5209c93f253e3c2b5ba02909f",
+      "size": 2821
+    },
+    "icons/recognition/stratagem/supply/solo-silo.png": {
+      "asset": "0b0545014e6739ee181405c5f3a2acadc15799be2ec979702e30898847caceb7.png",
+      "sha256": "d2703b772d95b1a58d4e113dffe834c56645851fbdf1761299d865d31719e350",
+      "size": 4147
+    },
+    "icons/recognition/stratagem/supply/spear.png": {
+      "asset": "cfa3275838c97542906827bfafbc0a38b6ab2734616c9bd63df6fe604d6e4b7d.png",
+      "sha256": "cbc191fb09a7a796912b6ff8858e61b32fa31ca166f2685339c3de447b1ae6f9",
+      "size": 2585
+    },
+    "icons/recognition/stratagem/supply/speargun.png": {
+      "asset": "d36dfed5f0d89bca68cbbf758444a88699c40e8609549889ba579cfbbdac06b6.png",
+      "sha256": "5aa683400e6adfa573e96758488af4f9ea94eb7baeb17ac9f9db9aff78288875",
+      "size": 3920
+    },
+    "icons/recognition/stratagem/supply/stalwart.png": {
+      "asset": "324722792ed61903cebf475771c4e1969a12c979df7079f995afda42456c3ebd.png",
+      "sha256": "efd68e3ee9c9967c1d0d4ceee8ffb2f7065534d864ca64b567ed7ba56e359ff3",
+      "size": 2035
+    },
+    "icons/recognition/stratagem/supply/sterilizer.png": {
+      "asset": "b4c58342f8f91d0322420efdfdc0464c86ac71d132dbb4a917625c6a05286911.png",
+      "sha256": "3f24e116d61f35a3234276f5a9483c99de1c06d29be035ec793c5c4fa8f1e324",
+      "size": 4578
+    },
+    "icons/recognition/stratagem/supply/supply-frv.png": {
+      "asset": "a3e67258c1506bd621eaa4a93409f1fc5a24b29d3f7644f911359b17fea606d1.png",
+      "sha256": "f031cf88a13d9fe75edc5ca5bc20ebac7f404d55ab4ff633e50c19082d7aa47c",
+      "size": 1256
+    },
+    "icons/recognition/stratagem/supply/supply-pack.png": {
+      "asset": "c07d735a858989f201dbc211f9125484db616a900cb34a697a9d03dd2a07ff73.png",
+      "sha256": "fb97489bd014dc1be6426ff39b242c86e65cb1c2e0efe869006aef493d4b4ea3",
+      "size": 1311
+    },
+    "icons/recognition/stratagem/supply/warp-pack.png": {
+      "asset": "b5b54cc9378e87e7f2f5f8f381086ddcdee02f217b7228f9c12a1d6f6599ea4a.png",
+      "sha256": "0cd54d4ae916610856bc809791eb1497c2a52903b382b3fad9e29f119c4270f3",
+      "size": 7406
+    },
+    "icons/recognition/stratagem/supply/wasp-launcher.png": {
+      "asset": "01a656e02afb5c21246a671151bc59c4a29d5dd43f0346c117df7f03a48d7da3.png",
+      "sha256": "5100ef01762848add826b0b8eb306d420f7eb491246417dfafd68204d6463d74",
+      "size": 2943
+    }
+  },
+  "manifest_version": 1,
+  "min_app_version": "2.0.0",
+  "notes": "Test content update revision 1",
+  "revision": 1,
+  "schema_version": 1
+}
