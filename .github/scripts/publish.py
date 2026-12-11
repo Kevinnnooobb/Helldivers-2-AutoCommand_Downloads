@@ -96,17 +96,32 @@ def app_manifest(tag, payload, files):
     }
 
 
+CONTENT_MANIFEST = "content-v2.json"
+CONTENT_MODULES = {"catalog", "weapons", "armor-helmets", "icons-display",
+                   "icons-recognition", "icons-additions", "equipment-assets"}
+
+
 def content_manifest(tag, payload, files):
-    raw = (payload / "content-v1.json").read_bytes()
+    raw = (payload / CONTENT_MANIFEST).read_bytes()
     manifest = json.loads(raw)
     revision = int(tag.rsplit("-", 1)[1])
-    if manifest["revision"] != revision or manifest["manifest_version"] != 1:
+    if (not 1 <= revision <= 9_007_199_254_740_991
+            or type(manifest["revision"]) is not int or manifest["revision"] != revision
+            or manifest["manifest_version"] != 2 or manifest["schema_version"] != 1):
         raise ValueError("Content manifest does not match the release")
-    assets = {entry["asset"] for entry in manifest["files"].values()}
-    if "data.json" not in assets or assets | {"content-v1.json"} != files:
+    modules = manifest["modules"]
+    if set(modules) != CONTENT_MODULES:
+        raise ValueError("Content manifest requires all seven modules")
+    expected = {CONTENT_MANIFEST, *(f"module-{module}.zip" for module in CONTENT_MODULES)}
+    if expected != files:
         raise ValueError("Unexpected or missing content files")
-    if any(not re.fullmatch(r"[0-9a-f]{64}\.png", n) for n in assets - {"data.json"}):
-        raise ValueError("Invalid content asset name")
+    for module, entry in modules.items():
+        name = f"module-{module}.zip"
+        if (entry["asset"] != name or not re.fullmatch(r"[0-9a-f]{64}", entry["sha256"])
+                or not re.fullmatch(r"[0-9a-f]{64}", entry["content_sha256"])
+                or type(entry["size"]) is not int
+                or (payload / name).stat().st_size != entry["size"]):
+            raise ValueError(f"Invalid metadata for {module}")
     return manifest, raw
 
 
@@ -162,7 +177,7 @@ def main():
     kind, channel, tag = match.groups()
     test = channel == "test"
     prefix = "test-" if test else ""
-    tag_pattern = f"v{SEMVER}" if kind == "app" else f"content-v1-{REVISION}"
+    tag_pattern = f"v{SEMVER}" if kind == "app" else f"content-v2-{REVISION}"
     if not re.fullmatch(prefix + tag_pattern, tag):
         raise ValueError("Invalid release tag")
     git("config", "user.name", "github-actions[bot]")
@@ -182,9 +197,9 @@ def main():
         feed = "h2ac-test-channel" if test else None
         compare = lambda item: version_key(item["version"])
     else:
-        filename = "content-v1.json"
+        filename = CONTENT_MANIFEST
         manifest, raw = content_manifest(tag, payload, files)
-        feed = "h2ac-test-content-channel" if test else "h2ac-content-channel"
+        feed = "h2ac-test-content-v2-channel" if test else "h2ac-content-v2-channel"
         compare = lambda item: item["revision"]
 
     previous = None
