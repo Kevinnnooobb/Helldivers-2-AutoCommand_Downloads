@@ -5,6 +5,7 @@ from pathlib import Path
 import re
 import subprocess
 import tempfile
+import time
 from urllib.parse import quote
 
 SEMVER = r"(?:0|[1-9][0-9]*)\.(?:0|[1-9][0-9]*)\.(?:0|[1-9][0-9]*)"
@@ -30,7 +31,23 @@ def read_release(tag):
         "api", "--paginate", f"repos/{os.environ['GITHUB_REPOSITORY']}/releases?per_page=100",
         "--jq", f'.[] | select(.tag_name == "{tag}")',
     )
-    return json.loads(releases) if releases.strip() else None
+    items = [json.loads(line) for line in releases.decode().splitlines() if line.strip()]
+    if not items:
+        return None
+    if len(items) > 1:
+        raise RuntimeError(f"Multiple releases found for tag {tag}")
+    return items[0]
+
+
+def wait_for_release(tag, attempts=15, delay=2):
+    """Wait for GitHub's release list API to reflect a newly created draft."""
+    for attempt in range(attempts):
+        release = read_release(tag)
+        if release is not None:
+            return release
+        if attempt + 1 < attempts:
+            time.sleep(delay)
+    return None
 
 
 def channel_head(channel, filename):
@@ -108,7 +125,7 @@ def publish_release(tag, paths, manifest_path, test, latest):
     if release is None:
         gh("release", "create", tag, "--target", "main", "--draft", "--latest=false",
            "--title", f"H2AC {tag}", *(["--prerelease"] if test else []))
-        release = read_release(tag)
+        release = wait_for_release(tag)
         if release is None:
             raise RuntimeError("Draft not found after creation")
 
@@ -119,8 +136,12 @@ def publish_release(tag, paths, manifest_path, test, latest):
             raise ValueError("Draft has unexpected assets")
         for start in range(0, len(paths), 80):
             gh("release", "upload", tag, *map(str, paths[start:start + 80]), "--clobber")
-        release = read_release(tag)
-        existing = release_assets(release)
+        for attempt in range(5):
+            existing = release_assets(release)
+            if existing == expected:
+                break
+            if attempt + 1 < 5:
+                time.sleep(2)
         if existing != expected:
             raise ValueError("Draft is missing release assets")
         gh("release", "edit", tag, "--draft=false", "--latest" if latest else "--latest=false")
