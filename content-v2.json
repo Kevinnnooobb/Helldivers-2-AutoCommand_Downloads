@@ -4,10 +4,10 @@
   "modules": {
     "armor-helmets": {
       "asset": "module-armor-helmets.zip",
-      "content_sha256": "20a7e02bb8627b018fc1de7732fd09d45a69f26b9d9c62839839f2d73f7c812f",
+      "content_sha256": "ea3404faeeb97faf7ec4e23937b57787d7eb6e4b07807213ce54e185422f12d4",
       "file_count": 1,
-      "sha256": "dd735c0e1230c03d25c682524463db651e8b598362a32eb238c858e8a49e8e93",
-      "size": 58369
+      "sha256": "4231882299c036ec136cb601cebb2400e33f89ca3d82b2bcaf43de0501d4b46c",
+      "size": 58358
     },
     "catalog": {
       "asset": "module-catalog.zip",
@@ -46,13 +46,13 @@
     },
     "weapons": {
       "asset": "module-weapons.zip",
-      "content_sha256": "a72f2f3603902c50780ab8aada5724295648bddf97fa4c708b54f768942bca25",
+      "content_sha256": "e6218855e1d3f41eb97de16477a2e7238d77ff541c1d62ef82493bdf60b509ee",
       "file_count": 1,
-      "sha256": "211f6ed9a5feeb0e8b44632c6380ff854760e2ea8fedab88d48403a0d97559e5",
-      "size": 4278
+      "sha256": "d5ca196e36891400d0e9d78931383e88eefa5868a3d0a18475b231e3a4533323",
+      "size": 4270
     }
   },
-  "notes": "补充武器，护甲，头盔索引",
-  "revision": 4,
+  "notes": "修正副武器 26 个格位与滚动标定，统一盔甲被动名称和随机分组。",
+  "revision": 5,
   "schema_version": 1
 }
