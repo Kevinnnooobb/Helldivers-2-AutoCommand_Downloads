@@ -39,10 +39,10 @@
     },
     "icons-recognition": {
       "asset": "module-icons-recognition.zip",
-      "content_sha256": "72c23ec0a0c6ac62efba79034df3ab72635c1cbd3131e6bdfe73776768447042",
+      "content_sha256": "f81b6dbe21206be390efcfcdcba7fb07cbda2009195ed608ab633fa0c5526ea9",
       "file_count": 110,
-      "sha256": "d0ed6359b1950f8c820aacd6e2a58bdcecf7751839f2e0a9931f52ba2e30a704",
-      "size": 417514
+      "sha256": "45e18f7428a817f56b34358a663beb56dec5fd525f35218329c3acba4352a6d8",
+      "size": 421823
     },
     "weapons": {
       "asset": "module-weapons.zip",
@@ -52,7 +52,7 @@
       "size": 4270
     }
   },
-  "notes": "修正副武器 26 个格位与滚动标定，统一盔甲被动名称和随机分组。",
-  "revision": 5,
+  "notes": "修复 28 张战备识别模板（覆盖 95/95 实机全量战备识别验证）",
+  "revision": 6,
   "schema_version": 1
 }
