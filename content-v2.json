@@ -46,13 +46,13 @@
     },
     "weapons": {
       "asset": "module-weapons.zip",
-      "content_sha256": "e6218855e1d3f41eb97de16477a2e7238d77ff541c1d62ef82493bdf60b509ee",
+      "content_sha256": "a5809cdf8d3c2966a914571043f4aaba84a5507e54b61a7b925c4cbaa3be6673",
       "file_count": 1,
-      "sha256": "d5ca196e36891400d0e9d78931383e88eefa5868a3d0a18475b231e3a4533323",
-      "size": 4270
+      "sha256": "17cf98122baf5d76e657d9801f86b128939d332a2a86d7211060b10084738a28",
+      "size": 4286
     }
   },
-  "notes": "更新战备识别图标，修正盔甲和头盔索引，并新增装备标题识别模板。最低程序版本 2.1.0。",
-  "revision": 7,
+  "notes": "适配游戏版本：湮灭之翼 8.0.0。包含最新战备识别图标、盔甲与头盔索引及装备标题识别模板。最低程序版本 2.1.0。",
+  "revision": 8,
   "schema_version": 1
 }
