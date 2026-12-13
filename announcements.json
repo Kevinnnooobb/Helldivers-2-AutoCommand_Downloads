@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "announcements": [
+    {
+      "id": "114514",
+      "title": "重大的医疗快讯",
+      "message": "Who ever read this,you are Gay",
+      "level": "important",
+      "published_at": 1797186300,
+      "expires_at": null
+    }
+  ]
+}
