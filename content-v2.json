@@ -1,13 +1,13 @@
 {
   "manifest_version": 2,
-  "min_app_version": "2.0.0",
+  "min_app_version": "2.1.0",
   "modules": {
     "armor-helmets": {
       "asset": "module-armor-helmets.zip",
-      "content_sha256": "ea3404faeeb97faf7ec4e23937b57787d7eb6e4b07807213ce54e185422f12d4",
+      "content_sha256": "239765fbd91293841c392b95e76978b44ba141f00c841d70017a64c6c16c4c08",
       "file_count": 1,
-      "sha256": "4231882299c036ec136cb601cebb2400e33f89ca3d82b2bcaf43de0501d4b46c",
-      "size": 58358
+      "sha256": "e40c49716eb3bb30e1fdca76dfef0a8a5e2b5121882c7afd1381b0fee94e38e5",
+      "size": 57730
     },
     "catalog": {
       "asset": "module-catalog.zip",
@@ -18,10 +18,10 @@
     },
     "equipment-assets": {
       "asset": "module-equipment-assets.zip",
-      "content_sha256": "eb1c2aefc260ed47861c3553dde0883b75c510400c9bc7d9c1787acf67637aba",
-      "file_count": 109,
-      "sha256": "e473ff06b9729fc547b7934b9a47d33b5b5bb1b4a030a7a8a171f7b5af685d9b",
-      "size": 2555194
+      "content_sha256": "1a6e196af2809817f1c000d39a72fdf1d98d1195099eccd7b03d8b079ed3b11e",
+      "file_count": 441,
+      "sha256": "963e34be0935dd6108c9057ca47a971c21311341bfbe126b7c762cc5ee56ff23",
+      "size": 2867984
     },
     "icons-additions": {
       "asset": "module-icons-additions.zip",
@@ -39,10 +39,10 @@
     },
     "icons-recognition": {
       "asset": "module-icons-recognition.zip",
-      "content_sha256": "f81b6dbe21206be390efcfcdcba7fb07cbda2009195ed608ab633fa0c5526ea9",
+      "content_sha256": "ae02a41fc73d274e423d7ff8600413fb65ff97257661dc36847cea855b49e3e3",
       "file_count": 110,
-      "sha256": "45e18f7428a817f56b34358a663beb56dec5fd525f35218329c3acba4352a6d8",
-      "size": 421823
+      "sha256": "55870842f7bfd340927321135eb328dbc13d3e6212939c510705a8ed1c8cd37c",
+      "size": 421033
     },
     "weapons": {
       "asset": "module-weapons.zip",
@@ -52,7 +52,7 @@
       "size": 4270
     }
   },
-  "notes": "修复 28 张战备识别模板（覆盖 95/95 实机全量战备识别验证）",
-  "revision": 6,
+  "notes": "更新战备识别图标，修正盔甲和头盔索引，并新增装备标题识别模板。最低程序版本 2.1.0。",
+  "revision": 7,
   "schema_version": 1
 }
