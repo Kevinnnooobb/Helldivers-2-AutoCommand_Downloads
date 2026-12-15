@@ -4,24 +4,24 @@
   "modules": {
     "armor-helmets": {
       "asset": "module-armor-helmets.zip",
-      "content_sha256": "239765fbd91293841c392b95e76978b44ba141f00c841d70017a64c6c16c4c08",
+      "content_sha256": "cbf399020308bfce8f6cea4985098efaf3deff08bc622bc1a10f4bfc370b8a9a",
       "file_count": 1,
-      "sha256": "e40c49716eb3bb30e1fdca76dfef0a8a5e2b5121882c7afd1381b0fee94e38e5",
-      "size": 57730
+      "sha256": "7a60b1693bc9d2745633f86e2a95bbf366b7689b7abdc37c2888feae9616ce4d",
+      "size": 59142
     },
     "catalog": {
       "asset": "module-catalog.zip",
-      "content_sha256": "b2ee0aa7d3af5a0e26a610d84705c7e12de354780baf76fb5ddcebb1d4ed984a",
+      "content_sha256": "77cb377289715bd67649e3b5afad8515babb54e66bdb1c125ba0786700f674ad",
       "file_count": 1,
-      "sha256": "a134a3261cc2dcf3f4489e04f22eee2a9eeeec1225bd6e45adc911aef3ee1d79",
-      "size": 18993
+      "sha256": "51233ec1981172b02df778eb53983d7b815e430a75384d81d4f55d89e5c29887",
+      "size": 19083
     },
     "equipment-assets": {
       "asset": "module-equipment-assets.zip",
-      "content_sha256": "1a6e196af2809817f1c000d39a72fdf1d98d1195099eccd7b03d8b079ed3b11e",
-      "file_count": 441,
-      "sha256": "963e34be0935dd6108c9057ca47a971c21311341bfbe126b7c762cc5ee56ff23",
-      "size": 2867984
+      "content_sha256": "0e112ac7266b93c5bfdb3ddb20d2fcbd86e84a9cb6c395dfe343d5a8636e27b1",
+      "file_count": 445,
+      "sha256": "18f8210ee36ddad331f3033b152c3761669d922d3783fe7c521ec71cc8bcdd42",
+      "size": 2983850
     },
     "icons-additions": {
       "asset": "module-icons-additions.zip",
@@ -46,13 +46,13 @@
     },
     "weapons": {
       "asset": "module-weapons.zip",
-      "content_sha256": "a5809cdf8d3c2966a914571043f4aaba84a5507e54b61a7b925c4cbaa3be6673",
+      "content_sha256": "9038904ada02c87cb26ca2f1b25ca6cb68a657dd0e2e73985d9aa64fcb0053fc",
       "file_count": 1,
-      "sha256": "17cf98122baf5d76e657d9801f86b128939d332a2a86d7211060b10084738a28",
-      "size": 4286
+      "sha256": "cc18f6574da7894ee5a49508698c68080ff0f121f80e182174eb98312eb5d500",
+      "size": 4333
     }
   },
-  "notes": "适配游戏版本：湮灭之翼 8.0.0。包含最新战备识别图标、盔甲与头盔索引及装备标题识别模板。最低程序版本 2.1.0。",
-  "revision": 8,
+  "notes": "沙漠军团债券更新",
+  "revision": 9,
   "schema_version": 1
 }
