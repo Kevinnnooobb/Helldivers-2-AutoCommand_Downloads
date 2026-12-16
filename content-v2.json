@@ -1,13 +1,13 @@
 {
   "manifest_version": 2,
-  "min_app_version": "2.1.0",
+  "min_app_version": "2.1.4",
   "modules": {
     "armor-helmets": {
       "asset": "module-armor-helmets.zip",
-      "content_sha256": "cbf399020308bfce8f6cea4985098efaf3deff08bc622bc1a10f4bfc370b8a9a",
+      "content_sha256": "3c9f316643b57d62378d2e40f6b3baa1ee61451bf91c650f609df046fafa5a53",
       "file_count": 1,
-      "sha256": "7a60b1693bc9d2745633f86e2a95bbf366b7689b7abdc37c2888feae9616ce4d",
-      "size": 59142
+      "sha256": "c6e22bd00ea7c9b4ad7d4ed67d7710d4c154ddb205f99dcff74ed97fe982d9bf",
+      "size": 59137
     },
     "catalog": {
       "asset": "module-catalog.zip",
@@ -44,6 +44,13 @@
       "sha256": "55870842f7bfd340927321135eb328dbc13d3e6212939c510705a8ed1c8cd37c",
       "size": 421033
     },
+    "themes": {
+      "asset": "module-themes.zip",
+      "content_sha256": "8d49f45945d0ae42d46daeba6fc1829df8a1f21c7eceb0bbd703136a9c140157",
+      "file_count": 4,
+      "sha256": "5d096496747ad1b6abc2a5f8dba1ddfd69386512a5c36f8cc82b450d3e7bd87d",
+      "size": 16775
+    },
     "weapons": {
       "asset": "module-weapons.zip",
       "content_sha256": "9038904ada02c87cb26ca2f1b25ca6cb68a657dd0e2e73985d9aa64fcb0053fc",
@@ -52,7 +59,7 @@
       "size": 4333
     }
   },
-  "notes": "沙漠军团债券更新",
-  "revision": 9,
+  "notes": "新增界面主题模块，支持终末地、极夜和赤轨的样式与动效更新。修正 RS-89 被动名称。",
+  "revision": 10,
   "schema_version": 1
 }
