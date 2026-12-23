@@ -11,10 +11,10 @@
     },
     "catalog": {
       "asset": "module-catalog.zip",
-      "content_sha256": "77cb377289715bd67649e3b5afad8515babb54e66bdb1c125ba0786700f674ad",
+      "content_sha256": "446159cbd90d60237b7c4c208225db282df888031dbcfd2589f2371ada73ea84",
       "file_count": 1,
-      "sha256": "51233ec1981172b02df778eb53983d7b815e430a75384d81d4f55d89e5c29887",
-      "size": 19083
+      "sha256": "61a4454ed0705e88e91a88ccbb3933602042668f2d65c57de513cf41f35cc720",
+      "size": 19297
     },
     "equipment-assets": {
       "asset": "module-equipment-assets.zip",
@@ -25,10 +25,10 @@
     },
     "icons-additions": {
       "asset": "module-icons-additions.zip",
-      "content_sha256": "4843843b7e56b96efc1cedb03e83e92c92a799977150f75f117c74d58cba0d60",
-      "file_count": 10,
-      "sha256": "8ad41e9c7f06e0143219146c35ae537f7e378f9d056c708bf87b365ce4af5726",
-      "size": 88011
+      "content_sha256": "ffcb7280bd993c84fd75b3974569f9e83f53edddda5639a4528bc6d2f8e12593",
+      "file_count": 12,
+      "sha256": "2a2759bd7d892c56894984ba53ef6cc4612bcc6a1b61dcd2e938f6dd08431917",
+      "size": 97946
     },
     "icons-display": {
       "asset": "module-icons-display.zip",
@@ -39,10 +39,10 @@
     },
     "icons-recognition": {
       "asset": "module-icons-recognition.zip",
-      "content_sha256": "ae02a41fc73d274e423d7ff8600413fb65ff97257661dc36847cea855b49e3e3",
-      "file_count": 110,
-      "sha256": "55870842f7bfd340927321135eb328dbc13d3e6212939c510705a8ed1c8cd37c",
-      "size": 421033
+      "content_sha256": "45fbd520cbdb92e2ded57118b69e80e4bf901786d15327d510972293355f9bcd",
+      "file_count": 112,
+      "sha256": "208cf1cd8d4bd6c47e8483d048198f56afee26600e36b0f97d1787dacae5eb57",
+      "size": 431016
     },
     "themes": {
       "asset": "module-themes.zip",
@@ -59,7 +59,7 @@
       "size": 4333
     }
   },
-  "notes": "新增界面主题模块，支持终末地、极夜和赤轨的样式与动效更新。修正 RS-89 被动名称。",
-  "revision": 10,
+  "notes": "",
+  "revision": 11,
   "schema_version": 1
 }
