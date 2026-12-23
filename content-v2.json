@@ -11,17 +11,17 @@
     },
     "catalog": {
       "asset": "module-catalog.zip",
-      "content_sha256": "446159cbd90d60237b7c4c208225db282df888031dbcfd2589f2371ada73ea84",
+      "content_sha256": "9497efa50417043c8381b3fd25fa95c89fabe24a7c683382bb7a66f9860a1fe6",
       "file_count": 1,
-      "sha256": "61a4454ed0705e88e91a88ccbb3933602042668f2d65c57de513cf41f35cc720",
-      "size": 19297
+      "sha256": "7948fd778118b06aa211371829c414c98bd2652e8c5ba1f8d2fdb6bc19d33a9e",
+      "size": 19302
     },
     "equipment-assets": {
       "asset": "module-equipment-assets.zip",
-      "content_sha256": "0e112ac7266b93c5bfdb3ddb20d2fcbd86e84a9cb6c395dfe343d5a8636e27b1",
-      "file_count": 445,
-      "sha256": "18f8210ee36ddad331f3033b152c3761669d922d3783fe7c521ec71cc8bcdd42",
-      "size": 2983850
+      "content_sha256": "15645b88aa592c834e942ca3f931eb630738f6f2735341314116c7d6eeda67a7",
+      "file_count": 447,
+      "sha256": "5edada887d3e4cc2a57645bc012190796eadd671878e534046afff2decd41b47",
+      "size": 2986167
     },
     "icons-additions": {
       "asset": "module-icons-additions.zip",
@@ -60,6 +60,6 @@
     }
   },
   "notes": "",
-  "revision": 11,
+  "revision": 12,
   "schema_version": 1
 }
